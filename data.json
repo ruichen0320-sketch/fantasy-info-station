@@ -1,6 +1,6 @@
 {
   "league_id": "10203",
-  "updated_at": "2026-12-05T13:26:48.237603+00:00",
+  "updated_at": "2026-12-05T22:43:06.936833+00:00",
   "endpoints": {
     "standings": {
       "ok": true,
@@ -1268,7 +1268,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/standings",
-          "time": "63.165903091431ms",
+          "time": "47.973871231079ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -1970,7 +1970,7 @@
                           "coverage_type": "week",
                           "week": "7",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "26"
                           }
@@ -2853,7 +2853,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard",
-          "time": "79.060077667236ms",
+          "time": "91.706037521362ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3307,7 +3307,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams",
-          "time": "39.693832397461ms",
+          "time": "46.923875808716ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3663,7 +3663,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796397930",
                         "selected_position": {
                           "coverage_type": "date",
@@ -3774,7 +3773,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796398458",
                         "selected_position": {
                           "coverage_type": "date",
@@ -4160,7 +4158,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796234795",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796509033",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -5373,7 +5372,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796398998",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5539,7 +5537,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796398606",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5758,7 +5755,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796397819",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5979,7 +5975,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796417823",
                         "selected_position": {
                           "coverage_type": "date",
@@ -6309,7 +6304,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796395375",
                         "selected_position": {
                           "coverage_type": "date",
@@ -6639,7 +6633,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796312415",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796485215",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -6988,8 +6983,8 @@
                           "ascii_last": "Holiday"
                         },
                         "url": "https://sports.yahoo.com/nba/players/4622",
-                        "status": "Q",
-                        "status_full": "Questionable",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
                         "injury_note": "Shoulder",
                         "editorial_player_key": "nba.p.4622",
                         "editorial_team_key": "nba.t.22",
@@ -7016,7 +7011,8 @@
                             "PG",
                             "SG",
                             "G",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -7028,7 +7024,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1796432957",
+                        "player_notes_last_timestamp": "1796504502",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -7307,7 +7303,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796403973",
                         "selected_position": {
                           "coverage_type": "date",
@@ -7544,9 +7539,6 @@
                           "ascii_last": "Quickley"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6417",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Foot",
                         "editorial_player_key": "nba.p.6417",
                         "editorial_team_key": "nba.t.28",
                         "editorial_team_full_name": "Toronto Raptors",
@@ -7583,7 +7575,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796239396",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796494378",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -7693,7 +7686,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1796449431",
+                        "player_notes_last_timestamp": "1796485633",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -8079,7 +8072,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796401447",
                         "selected_position": {
                           "coverage_type": "date",
@@ -8267,9 +8259,6 @@
                           "ascii_last": "Gobert"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5197",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Foot",
                         "editorial_player_key": "nba.p.5197",
                         "editorial_team_key": "nba.t.16",
                         "editorial_team_full_name": "Minnesota Timberwolves",
@@ -8305,7 +8294,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796263762",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796509173",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -8359,7 +8349,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796404117",
                         "selected_position": {
                           "coverage_type": "date",
@@ -8470,7 +8459,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796404305",
                         "selected_position": {
                           "coverage_type": "date",
@@ -8641,7 +8629,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796244044",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796495184",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -8797,7 +8786,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796399118",
                         "selected_position": {
                           "coverage_type": "date",
@@ -8967,7 +8955,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796399215",
                         "selected_position": {
                           "coverage_type": "date",
@@ -9023,7 +9010,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796403495",
                         "selected_position": {
                           "coverage_type": "date",
@@ -9099,6 +9085,9 @@
                           "ascii_last": "Allen"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5835",
+                        "status": "Q",
+                        "status_full": "Questionable",
+                        "injury_note": "Oblique",
                         "editorial_player_key": "nba.p.5835",
                         "editorial_team_key": "nba.t.5",
                         "editorial_team_full_name": "Cleveland Cavaliers",
@@ -9134,7 +9123,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796356010",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796508428",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -9523,7 +9513,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796191603",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796504998",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -9681,7 +9672,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796402855",
                         "selected_position": {
                           "coverage_type": "date",
@@ -10070,7 +10060,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796408826",
                         "selected_position": {
                           "coverage_type": "date",
@@ -10464,7 +10453,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796170802",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796493479",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -10621,7 +10611,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796398395",
                         "selected_position": {
                           "coverage_type": "date",
@@ -11007,7 +10996,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796399225",
                         "selected_position": {
                           "coverage_type": "date",
@@ -11122,7 +11110,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796423145",
                         "selected_position": {
                           "coverage_type": "date",
@@ -11288,7 +11275,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796404147",
                         "selected_position": {
                           "coverage_type": "date",
@@ -11445,7 +11431,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796399373",
                         "selected_position": {
                           "coverage_type": "date",
@@ -11575,9 +11560,6 @@
                           "ascii_last": "Barnes"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6515",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Knee",
                         "editorial_player_key": "nba.p.6515",
                         "editorial_team_key": "nba.t.28",
                         "editorial_team_full_name": "Toronto Raptors",
@@ -11614,7 +11596,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796256167",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796494221",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -12292,8 +12275,8 @@
                           "ascii_last": "Green"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6513",
-                        "status": "Q",
-                        "status_full": "Questionable",
+                        "status": "P",
+                        "status_full": "Probable",
                         "injury_note": "Illness",
                         "editorial_player_key": "nba.p.6513",
                         "editorial_team_key": "nba.t.3",
@@ -12332,7 +12315,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796274982",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796499173",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -12391,7 +12375,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796352676",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796492497",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -12633,9 +12618,6 @@
                           "ascii_last": "Murray-Boyles"
                         },
                         "url": "https://sports.yahoo.com/nba/players/10443",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Lower Leg",
                         "editorial_player_key": "nba.p.10443",
                         "editorial_team_key": "nba.t.28",
                         "editorial_team_full_name": "Toronto Raptors",
@@ -12672,7 +12654,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796235554",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796494124",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -12783,7 +12766,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796339972",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796485376",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -13009,7 +12993,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796416987",
                         "selected_position": {
                           "coverage_type": "date",
@@ -13338,7 +13321,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796398797",
                         "selected_position": {
                           "coverage_type": "date",
@@ -13413,9 +13395,6 @@
                           "ascii_last": "Towns"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5432",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Achilles",
                         "editorial_player_key": "nba.p.5432",
                         "editorial_team_key": "nba.t.18",
                         "editorial_team_full_name": "New York Knicks",
@@ -13452,7 +13431,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796256017",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796508726",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -13507,7 +13487,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796310562",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796485864",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -13619,7 +13600,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1796448879",
+                        "player_notes_last_timestamp": "1796484991",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -13693,6 +13674,9 @@
                           "ascii_last": "Anunoby"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5836",
+                        "status": "Q",
+                        "status_full": "Questionable",
+                        "injury_note": "Hamstring",
                         "editorial_player_key": "nba.p.5836",
                         "editorial_team_key": "nba.t.18",
                         "editorial_team_full_name": "New York Knicks",
@@ -13729,7 +13713,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1796268991",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1796508419",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-05",
@@ -13964,7 +13949,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1796404226",
                         "selected_position": {
                           "coverage_type": "date",
@@ -13989,7 +13973,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams;out=roster",
-          "time": "105.79681396484ms",
+          "time": "111.34099960327ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -25836,7 +25820,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/transactions",
-          "time": "57.327032089233ms",
+          "time": "75.392961502075ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -26471,7 +26455,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399225"
               },
               {
@@ -26525,7 +26508,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796191603"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796504998"
               },
               {
                 "player_key": "478.p.4614",
@@ -26636,8 +26620,8 @@
                   "ascii_last": "Holiday"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4622",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Shoulder",
                 "editorial_player_key": "nba.p.4622",
                 "editorial_team_key": "nba.t.22",
@@ -26664,7 +26648,8 @@
                     "PG",
                     "SG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -26676,7 +26661,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1796432957"
+                "player_notes_last_timestamp": "1796504502"
               },
               {
                 "player_key": "478.p.4631",
@@ -27017,7 +27002,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399215"
               },
               {
@@ -27072,7 +27056,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796416987"
               },
               {
@@ -27132,7 +27115,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;start=0;count=25",
-          "time": "23.981094360352ms",
+          "time": "27.562856674194ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -27767,7 +27750,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399225"
               },
               {
@@ -27821,7 +27803,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796191603"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796504998"
               },
               {
                 "player_key": "478.p.4614",
@@ -27932,8 +27915,8 @@
                   "ascii_last": "Holiday"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4622",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Shoulder",
                 "editorial_player_key": "nba.p.4622",
                 "editorial_team_key": "nba.t.22",
@@ -27960,7 +27943,8 @@
                     "PG",
                     "SG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -27972,7 +27956,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1796432957"
+                "player_notes_last_timestamp": "1796504502"
               },
               {
                 "player_key": "478.p.4631",
@@ -28313,7 +28297,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399215"
               },
               {
@@ -28368,7 +28351,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796416987"
               },
               {
@@ -28470,7 +28452,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796415288"
               },
               {
@@ -28571,7 +28552,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398458"
               },
               {
@@ -28740,9 +28720,6 @@
                   "ascii_last": "Drummond"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5015",
-                "status": "O",
-                "status_full": "Out (short-term injury)",
-                "injury_note": "Concussion",
                 "editorial_player_key": "nba.p.5015",
                 "editorial_team_key": "nba.t.18",
                 "editorial_team_full_name": "New York Knicks",
@@ -28766,8 +28743,7 @@
                 "eligible_positions": {
                   "position": [
                     "C",
-                    "Util",
-                    "IL"
+                    "Util"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -28780,7 +28756,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1796397019"
+                "player_notes_last_timestamp": "1796508831"
               },
               {
                 "player_key": "478.p.5069",
@@ -28876,9 +28852,7 @@
                     "SG",
                     "C"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795623011"
+                }
               },
               {
                 "player_key": "478.p.5159",
@@ -29288,9 +29262,6 @@
                   "ascii_last": "Gobert"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5197",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Foot",
                 "editorial_player_key": "nba.p.5197",
                 "editorial_team_key": "nba.t.16",
                 "editorial_team_full_name": "Minnesota Timberwolves",
@@ -29326,7 +29297,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796263762"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796509173"
               },
               {
                 "player_key": "478.p.5245",
@@ -30225,8 +30197,8 @@
                   "ascii_last": "Clarkson"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5357",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Foot",
                 "editorial_player_key": "nba.p.5357",
                 "editorial_team_key": "nba.t.18",
@@ -30254,7 +30226,8 @@
                     "G",
                     "SF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -30265,7 +30238,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796237993"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796508815"
               },
               {
                 "player_key": "478.p.5362",
@@ -30376,9 +30350,6 @@
                   "ascii_last": "Towns"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5432",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Achilles",
                 "editorial_player_key": "nba.p.5432",
                 "editorial_team_key": "nba.t.18",
                 "editorial_team_full_name": "New York Knicks",
@@ -30415,7 +30386,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796256017"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796508726"
               },
               {
                 "player_key": "478.p.5433",
@@ -31105,7 +31077,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796244044"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796495184"
               },
               {
                 "player_key": "478.p.5582",
@@ -32049,7 +32022,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796417823"
               },
               {
@@ -32246,9 +32218,7 @@
                     "PF",
                     "C"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795629048"
+                }
               },
               {
                 "player_key": "478.p.5764",
@@ -32395,7 +32365,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796312415"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796485215"
               },
               {
                 "player_key": "478.p.5768",
@@ -32448,7 +32419,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795975270"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796490894"
               },
               {
                 "player_key": "478.p.5769",
@@ -32594,7 +32566,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796396122"
               },
               {
@@ -32694,7 +32665,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399373"
               },
               {
@@ -32744,7 +32714,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398606"
               },
               {
@@ -32807,6 +32776,9 @@
                   "ascii_last": "Allen"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5835",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Oblique",
                 "editorial_player_key": "nba.p.5835",
                 "editorial_team_key": "nba.t.5",
                 "editorial_team_full_name": "Cleveland Cavaliers",
@@ -32842,7 +32814,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796356010"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796508428"
               },
               {
                 "player_key": "478.p.5836",
@@ -32855,6 +32828,9 @@
                   "ascii_last": "Anunoby"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5836",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Hamstring",
                 "editorial_player_key": "nba.p.5836",
                 "editorial_team_key": "nba.t.18",
                 "editorial_team_full_name": "New York Knicks",
@@ -32891,7 +32867,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796268991"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796508419"
               },
               {
                 "player_key": "478.p.5840",
@@ -33538,6 +33515,9 @@
                   "ascii_last": "Ayton"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5958",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Illness",
                 "editorial_player_key": "nba.p.5958",
                 "editorial_team_key": "nba.t.27",
                 "editorial_team_full_name": "Washington Wizards",
@@ -33573,7 +33553,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795941650"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796507396"
               },
               {
                 "player_key": "478.p.5959",
@@ -33620,9 +33601,7 @@
                     "SG",
                     "SF"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795622512"
+                }
               },
               {
                 "player_key": "478.p.6014",
@@ -33771,7 +33750,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796395375"
               },
               {
@@ -34674,9 +34652,6 @@
                   "ascii_last": "Williams III"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6038",
-                "status": "O",
-                "status_full": "Out (short-term injury)",
-                "injury_note": "Illness",
                 "editorial_player_key": "nba.p.6038",
                 "editorial_team_key": "nba.t.22",
                 "editorial_team_full_name": "Portland Trail Blazers",
@@ -34700,8 +34675,7 @@
                 "eligible_positions": {
                   "position": [
                     "C",
-                    "Util",
-                    "IL"
+                    "Util"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -34714,7 +34688,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1796433011"
+                "player_notes_last_timestamp": "1796504621"
               },
               {
                 "player_key": "478.p.6043",
@@ -35451,7 +35425,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796404147"
               },
               {
@@ -35506,7 +35479,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796170802"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796493479"
               },
               {
                 "player_key": "478.p.6166",
@@ -35854,7 +35828,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796310562"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796485864"
               },
               {
                 "player_key": "478.p.6175",
@@ -36446,7 +36421,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1796449431"
+                "player_notes_last_timestamp": "1796485633"
               },
               {
                 "player_key": "478.p.6236",
@@ -37252,7 +37227,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796234795"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796509033"
               },
               {
                 "player_key": "478.p.6396",
@@ -37351,7 +37327,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796409292"
               },
               {
@@ -37597,7 +37572,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398797"
               },
               {
@@ -37862,8 +37836,8 @@
                   "ascii_last": "Green"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6410",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Ankle",
                 "editorial_player_key": "nba.p.6410",
                 "editorial_team_key": "nba.t.26",
@@ -37891,7 +37865,8 @@
                     "G",
                     "SF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -37902,7 +37877,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796260336"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796506457"
               },
               {
                 "player_key": "478.p.6411",
@@ -38112,9 +38088,6 @@
                   "ascii_last": "Quickley"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6417",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Foot",
                 "editorial_player_key": "nba.p.6417",
                 "editorial_team_key": "nba.t.28",
                 "editorial_team_full_name": "Toronto Raptors",
@@ -38151,7 +38124,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796239396"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796494378"
               },
               {
                 "player_key": "478.p.6418",
@@ -38449,7 +38423,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398998"
               },
               {
@@ -38694,7 +38667,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399645"
               },
               {
@@ -38943,7 +38915,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796423145"
               },
               {
@@ -38957,8 +38928,8 @@
                   "ascii_last": "Green"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6513",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "P",
+                "status_full": "Probable",
                 "injury_note": "Illness",
                 "editorial_player_key": "nba.p.6513",
                 "editorial_team_key": "nba.t.3",
@@ -38997,7 +38968,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796274982"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796499173"
               },
               {
                 "player_key": "478.p.6514",
@@ -39063,9 +39035,6 @@
                   "ascii_last": "Barnes"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6515",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Knee",
                 "editorial_player_key": "nba.p.6515",
                 "editorial_team_key": "nba.t.28",
                 "editorial_team_full_name": "Toronto Raptors",
@@ -39102,7 +39071,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796256167"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796494221"
               },
               {
                 "player_key": "478.p.6516",
@@ -39200,7 +39170,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796397819"
               },
               {
@@ -39348,7 +39317,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399118"
               },
               {
@@ -39893,7 +39861,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796403854"
               },
               {
@@ -39991,7 +39958,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796140692"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796486195"
               },
               {
                 "player_key": "478.p.6574",
@@ -41562,7 +41530,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796404226"
               },
               {
@@ -42909,7 +42876,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796399432"
               },
               {
@@ -43743,9 +43709,7 @@
                     "SG",
                     "SF"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795630243"
+                }
               },
               {
                 "player_key": "478.p.6743",
@@ -44634,7 +44598,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796411620"
               },
               {
@@ -45267,7 +45230,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796404305"
               },
               {
@@ -45514,7 +45476,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796403973"
               },
               {
@@ -46766,7 +46727,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796402855"
               },
               {
@@ -47750,7 +47710,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796401447"
               },
               {
@@ -48085,9 +48044,7 @@
                     "SG",
                     "C"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795630056"
+                }
               },
               {
                 "player_key": "478.p.10160",
@@ -48963,7 +48920,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796397930"
               },
               {
@@ -49062,7 +49018,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398395"
               },
               {
@@ -49696,7 +49651,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796404117"
               },
               {
@@ -49940,7 +49894,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796339972"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796485376"
               },
               {
                 "player_key": "478.p.10291",
@@ -50132,7 +50087,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796408826"
               },
               {
@@ -50180,9 +50134,7 @@
                     "SG",
                     "SF"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1795631604"
+                }
               },
               {
                 "player_key": "478.p.10296",
@@ -50490,9 +50442,6 @@
                   "ascii_last": "Furphy"
                 },
                 "url": "https://sports.yahoo.com/nba/players/10305",
-                "status": "O",
-                "status_full": "Out (short-term injury)",
-                "injury_note": "Knee",
                 "editorial_player_key": "nba.p.10305",
                 "editorial_team_key": "nba.t.11",
                 "editorial_team_full_name": "Indiana Pacers",
@@ -50519,8 +50468,7 @@
                     "G",
                     "SF",
                     "F",
-                    "Util",
-                    "IL"
+                    "Util"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -50824,7 +50772,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1796352676"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1796492497"
               },
               {
                 "player_key": "478.p.10313",
@@ -51166,7 +51115,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796418509"
               },
               {
@@ -51844,7 +51792,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1796398457"
               },
               {
@@ -51906,7 +51853,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;sort_type=date;sort_date=2026-12-05;start=0;count=500",
-          "time": "172.14703559875ms",
+          "time": "168.71213912964ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -53502,7 +53449,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=1",
-          "time": "69.506883621216ms",
+          "time": "89.058876037598ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -55099,7 +55046,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=2",
-          "time": "83.544969558716ms",
+          "time": "80.260038375854ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -56696,7 +56643,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=3",
-          "time": "91.015815734863ms",
+          "time": "81.462860107422ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -58293,7 +58240,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=4",
-          "time": "74.575901031494ms",
+          "time": "92.905044555664ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -59890,7 +59837,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=5",
-          "time": "69.669961929321ms",
+          "time": "72.896003723145ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -61487,7 +61434,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=6",
-          "time": "82.860946655273ms",
+          "time": "86.682081222534ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -62189,7 +62136,7 @@
                           "coverage_type": "week",
                           "week": "7",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "26"
                           }
@@ -63072,7 +63019,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=7",
-          "time": "77.401876449585ms",
+          "time": "88.680982589722ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -63868,7 +63815,7 @@
                           "coverage_type": "week",
                           "week": "8",
                           "total": {
-                            "remaining_games": "46",
+                            "remaining_games": "43",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -64417,7 +64364,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=8",
-          "time": "73.413133621216ms",
+          "time": "70.574998855591ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -65762,7 +65709,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=9",
-          "time": "68.36986541748ms",
+          "time": "74.859142303467ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -67107,7 +67054,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=10",
-          "time": "65.531015396118ms",
+          "time": "73.184967041016ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -68452,7 +68399,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=11",
-          "time": "63.297033309937ms",
+          "time": "78.228950500488ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -69797,7 +69744,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=12",
-          "time": "69.999217987061ms",
+          "time": "70.764064788818ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -71142,7 +71089,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=13",
-          "time": "72.590112686157ms",
+          "time": "66.645860671997ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -72487,7 +72434,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=14",
-          "time": "67.846775054932ms",
+          "time": "68.333864212036ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -73832,7 +73779,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=15",
-          "time": "74.176073074341ms",
+          "time": "80.767869949341ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -75177,7 +75124,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=16",
-          "time": "62.022924423218ms",
+          "time": "65.825939178467ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -76522,7 +76469,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=17",
-          "time": "89.847087860107ms",
+          "time": "71.382999420166ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -77867,7 +77814,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=18",
-          "time": "69.586992263794ms",
+          "time": "73.962926864624ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -77921,7 +77868,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=19",
-          "time": "18.157958984375ms",
+          "time": "22.41587638855ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -77975,7 +77922,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=20",
-          "time": "16.647100448608ms",
+          "time": "20.483016967773ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78029,7 +77976,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=21",
-          "time": "16.59893989563ms",
+          "time": "16.49808883667ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78085,7 +78032,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=22",
-          "time": "15.5189037323ms",
+          "time": "10.875940322876ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78141,7 +78088,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=23",
-          "time": "17.807006835938ms",
+          "time": "12.981176376343ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78197,7 +78144,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=24",
-          "time": "13.776063919067ms",
+          "time": "13.360023498535ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78253,7 +78200,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=25",
-          "time": "15.077114105225ms",
+          "time": "11.620998382568ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
