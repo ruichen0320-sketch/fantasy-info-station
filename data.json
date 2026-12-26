@@ -1,6 +1,6 @@
 {
   "league_id": "10203",
-  "updated_at": "2026-12-26T00:09:45.019785+00:00",
+  "updated_at": "2026-12-26T06:04:45.788368+00:00",
   "endpoints": {
     "standings": {
       "ok": true,
@@ -665,12 +665,12 @@
                   },
                   "waiver_priority": "12",
                   "faab_balance": "74",
-                  "number_of_moves": "26",
+                  "number_of_moves": "27",
                   "number_of_trades": "1",
                   "roster_adds": {
                     "coverage_type": "week",
                     "coverage_value": "9",
-                    "value": "2"
+                    "value": "3"
                   },
                   "league_scoring_type": "head",
                   "draft_position": "1",
@@ -1268,7 +1268,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/standings",
-          "time": "47.607898712158ms",
+          "time": "44.377088546753ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -1338,7 +1338,7 @@
                       },
                       {
                         "stat_id": "10",
-                        "is_tied": "1"
+                        "winner_team_key": "478.l.10203.t.1"
                       },
                       {
                         "stat_id": "12",
@@ -1408,47 +1408,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "164/314"
+                                "value": "185/366"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".522"
+                                "value": ".505"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "66/94"
+                                "value": "77/107"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".702"
+                                "value": ".720"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "47"
+                                "value": "55"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "441"
+                                "value": "502"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "136"
+                                "value": "155"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "98"
+                                "value": "110"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "14"
+                                "value": "19"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "16"
+                                "value": "18"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "57"
+                                "value": "62"
                               }
                             ]
                           }
@@ -1456,15 +1456,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "6"
+                          "total": "7"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
+                            "remaining_games": "15",
                             "live_games": "1",
-                            "completed_games": "23"
+                            "completed_games": "27"
                           }
                         }
                       },
@@ -1507,7 +1507,7 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "146/307"
+                                "value": "156/328"
                               },
                               {
                                 "stat_id": "5",
@@ -1515,39 +1515,39 @@
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "49/70"
+                                "value": "50/72"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".700"
+                                "value": ".694"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "47"
+                                "value": "50"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "388"
+                                "value": "412"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "119"
+                                "value": "132"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "85"
+                                "value": "92"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "24"
+                                "value": "25"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "11"
+                                "value": "13"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "43"
+                                "value": "48"
                               }
                             ]
                           }
@@ -1561,9 +1561,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "11",
-                            "live_games": "2",
-                            "completed_games": "24"
+                            "remaining_games": "10",
+                            "live_games": "0",
+                            "completed_games": "27"
                           }
                         }
                       }
@@ -1597,7 +1597,7 @@
                       },
                       {
                         "stat_id": "12",
-                        "winner_team_key": "478.l.10203.t.2"
+                        "winner_team_key": "478.l.10203.t.8"
                       },
                       {
                         "stat_id": "15",
@@ -1662,15 +1662,15 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "109/238"
+                                "value": "109/240"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".458"
+                                "value": ".454"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "46/68"
+                                "value": "48/71"
                               },
                               {
                                 "stat_id": "8",
@@ -1682,7 +1682,7 @@
                               },
                               {
                                 "stat_id": "12",
-                                "value": "300"
+                                "value": "302"
                               },
                               {
                                 "stat_id": "15",
@@ -1690,11 +1690,11 @@
                               },
                               {
                                 "stat_id": "16",
-                                "value": "67"
+                                "value": "68"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "24"
+                                "value": "25"
                               },
                               {
                                 "stat_id": "18",
@@ -1710,15 +1710,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
                             "remaining_games": "16",
-                            "live_games": "1",
-                            "completed_games": "22"
+                            "live_games": "0",
+                            "completed_games": "23"
                           }
                         }
                       },
@@ -1761,39 +1761,39 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "89/209"
+                                "value": "107/246"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".426"
+                                "value": ".435"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "63/78"
+                                "value": "66/81"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".808"
+                                "value": ".815"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "25"
+                                "value": "28"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "266"
+                                "value": "308"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "109"
+                                "value": "119"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "69"
+                                "value": "77"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "18"
+                                "value": "20"
                               },
                               {
                                 "stat_id": "18",
@@ -1801,7 +1801,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "34"
+                                "value": "40"
                               }
                             ]
                           }
@@ -1809,15 +1809,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "3"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "19",
-                            "live_games": "0",
-                            "completed_games": "22"
+                            "remaining_games": "16",
+                            "live_games": "1",
+                            "completed_games": "24"
                           }
                         }
                       }
@@ -1916,47 +1916,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "111/235"
+                                "value": "117/246"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".472"
+                                "value": ".476"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "53/71"
+                                "value": "55/73"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".746"
+                                "value": ".753"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "33"
+                                "value": "34"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "308"
+                                "value": "323"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "130"
+                                "value": "135"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "91"
+                                "value": "93"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "21"
+                                "value": "23"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "12"
+                                "value": "13"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "53"
+                                "value": "54"
                               }
                             ]
                           }
@@ -1970,9 +1970,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
-                            "completed_games": "24"
+                            "remaining_games": "15",
+                            "live_games": "1",
+                            "completed_games": "25"
                           }
                         }
                       },
@@ -2015,35 +2015,35 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "96/229"
+                                "value": "100/237"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".419"
+                                "value": ".422"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "56/82"
+                                "value": "60/88"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".683"
+                                "value": ".682"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "23"
+                                "value": "24"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "271"
+                                "value": "284"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "118"
+                                "value": "132"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "71"
+                                "value": "76"
                               },
                               {
                                 "stat_id": "17",
@@ -2055,7 +2055,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "35"
+                                "value": "41"
                               }
                             ]
                           }
@@ -2069,9 +2069,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
-                            "live_games": "1",
-                            "completed_games": "21"
+                            "remaining_games": "17",
+                            "live_games": "0",
+                            "completed_games": "23"
                           }
                         }
                       }
@@ -2093,7 +2093,7 @@
                     "stat_winner": [
                       {
                         "stat_id": "5",
-                        "winner_team_key": "478.l.10203.t.9"
+                        "winner_team_key": "478.l.10203.t.4"
                       },
                       {
                         "stat_id": "8",
@@ -2170,47 +2170,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "122/287"
+                                "value": "142/321"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".425"
+                                "value": ".442"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "50/64"
+                                "value": "59/74"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".781"
+                                "value": ".797"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "48"
+                                "value": "53"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "342"
+                                "value": "396"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "111"
+                                "value": "120"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "92"
+                                "value": "102"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "23"
+                                "value": "28"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "18"
+                                "value": "21"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "52"
+                                "value": "57"
                               }
                             ]
                           }
@@ -2218,15 +2218,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "6"
+                          "total": "7"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "19",
-                            "live_games": "0",
-                            "completed_games": "21"
+                            "remaining_games": "17",
+                            "live_games": "1",
+                            "completed_games": "23"
                           }
                         }
                       },
@@ -2269,47 +2269,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "95/213"
+                                "value": "99/230"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".446"
+                                "value": ".430"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "48/69"
+                                "value": "49/71"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".696"
+                                "value": ".690"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "32"
+                                "value": "34"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "270"
+                                "value": "281"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "112"
+                                "value": "125"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "64"
+                                "value": "66"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "13"
+                                "value": "17"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "15"
+                                "value": "16"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "44"
+                                "value": "50"
                               }
                             ]
                           }
@@ -2317,15 +2317,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "3"
+                          "total": "2"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "12",
-                            "live_games": "7",
-                            "completed_games": "23"
+                            "remaining_games": "11",
+                            "live_games": "0",
+                            "completed_games": "31"
                           }
                         }
                       }
@@ -2363,7 +2363,7 @@
                       },
                       {
                         "stat_id": "15",
-                        "winner_team_key": "478.l.10203.t.12"
+                        "winner_team_key": "478.l.10203.t.5"
                       },
                       {
                         "stat_id": "16",
@@ -2398,12 +2398,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -2424,47 +2424,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "129/278"
+                                "value": "151/322"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".464"
+                                "value": ".469"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "63/73"
+                                "value": "76/91"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".863"
+                                "value": ".835"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "44"
+                                "value": "50"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "365"
+                                "value": "428"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "126"
+                                "value": "153"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "102"
+                                "value": "117"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "28"
+                                "value": "35"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "13"
+                                "value": "16"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "41"
+                                "value": "48"
                               }
                             ]
                           }
@@ -2472,15 +2472,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "6"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "14",
-                            "live_games": "0",
-                            "completed_games": "24"
+                            "remaining_games": "11",
+                            "live_games": "2",
+                            "completed_games": "25"
                           }
                         }
                       },
@@ -2523,47 +2523,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "152/332"
+                                "value": "163/359"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".458"
+                                "value": ".454"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "61/69"
+                                "value": "64/75"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".884"
+                                "value": ".853"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "52"
+                                "value": "57"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "417"
+                                "value": "447"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "136"
+                                "value": "149"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "91"
+                                "value": "105"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "17"
+                                "value": "20"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "9"
+                                "value": "10"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "47"
+                                "value": "51"
                               }
                             ]
                           }
@@ -2571,15 +2571,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "4"
+                          "total": "3"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
-                            "live_games": "0",
-                            "completed_games": "26"
+                            "remaining_games": "16",
+                            "live_games": "1",
+                            "completed_games": "28"
                           }
                         }
                       }
@@ -2633,7 +2633,7 @@
                       },
                       {
                         "stat_id": "19",
-                        "winner_team_key": "478.l.10203.t.7"
+                        "winner_team_key": "478.l.10203.t.10"
                       }
                     ]
                   },
@@ -2678,47 +2678,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "108/216"
+                                "value": "114/231"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".500"
+                                "value": ".494"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "53/66"
+                                "value": "60/73"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".803"
+                                "value": ".822"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "41"
+                                "value": "45"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "310"
+                                "value": "333"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "93"
+                                "value": "97"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "70"
+                                "value": "75"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "32"
+                                "value": "36"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "13"
+                                "value": "14"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "30"
+                                "value": "37"
                               }
                             ]
                           }
@@ -2726,14 +2726,14 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
+                            "remaining_games": "12",
+                            "live_games": "2",
                             "completed_games": "22"
                           }
                         }
@@ -2777,7 +2777,7 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "95/182"
+                                "value": "96/184"
                               },
                               {
                                 "stat_id": "5",
@@ -2797,11 +2797,11 @@
                               },
                               {
                                 "stat_id": "12",
-                                "value": "293"
+                                "value": "295"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "98"
+                                "value": "100"
                               },
                               {
                                 "stat_id": "16",
@@ -2817,7 +2817,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "34"
+                                "value": "35"
                               }
                             ]
                           }
@@ -2825,14 +2825,14 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "4"
+                          "total": "5"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
+                            "remaining_games": "15",
+                            "live_games": "1",
                             "completed_games": "21"
                           }
                         }
@@ -2853,7 +2853,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard",
-          "time": "101.50384902954ms",
+          "time": "83.158016204834ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3047,12 +3047,12 @@
                 },
                 "waiver_priority": "12",
                 "faab_balance": "74",
-                "number_of_moves": "26",
+                "number_of_moves": "27",
                 "number_of_trades": "1",
                 "roster_adds": {
                   "coverage_type": "week",
                   "coverage_value": "9",
-                  "value": "2"
+                  "value": "3"
                 },
                 "league_scoring_type": "head",
                 "draft_position": "1",
@@ -3307,7 +3307,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams",
-          "time": "45.332193374634ms",
+          "time": "43.078899383545ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3670,7 +3670,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798086309",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798247058",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -3833,7 +3834,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798089475",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798257261",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -3888,7 +3890,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798115724",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798257671",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -4491,7 +4494,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798236132",
+                        "player_notes_last_timestamp": "1798263375",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -5118,7 +5121,6 @@
                         "url": "https://sports.yahoo.com/nba/players/6568",
                         "status": "O",
                         "status_full": "Out (short-term injury)",
-                        "injury_note": "Ankle",
                         "editorial_player_key": "nba.p.6568",
                         "editorial_team_key": "nba.t.16",
                         "editorial_team_full_name": "Minnesota Timberwolves",
@@ -6041,7 +6043,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798114571",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798262805",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -6502,7 +6505,6 @@
                         "url": "https://sports.yahoo.com/nba/players/6549",
                         "status": "O",
                         "status_full": "Out (short-term injury)",
-                        "injury_note": "Foot",
                         "editorial_player_key": "nba.p.6549",
                         "editorial_team_key": "nba.t.16",
                         "editorial_team_full_name": "Minnesota Timberwolves",
@@ -6912,12 +6914,12 @@
                 },
                 "waiver_priority": "12",
                 "faab_balance": "74",
-                "number_of_moves": "26",
+                "number_of_moves": "27",
                 "number_of_trades": "1",
                 "roster_adds": {
                   "coverage_type": "week",
                   "coverage_value": "9",
-                  "value": "2"
+                  "value": "3"
                 },
                 "league_scoring_type": "head",
                 "draft_position": "1",
@@ -6985,7 +6987,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798114704",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798257092",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -7267,7 +7270,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798132952",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798262456",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -7485,7 +7489,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1797960788",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798254544",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -7549,6 +7554,115 @@
                         }
                       },
                       {
+                        "player_key": "478.p.10065",
+                        "player_id": "10065",
+                        "name": {
+                          "full": "Toumani Camara",
+                          "first": "Toumani",
+                          "last": "Camara",
+                          "ascii_first": "Toumani",
+                          "ascii_last": "Camara"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/10065",
+                        "editorial_player_key": "nba.p.10065",
+                        "editorial_team_key": "nba.t.22",
+                        "editorial_team_full_name": "Portland Trail Blazers",
+                        "editorial_team_abbr": "POR",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/portland/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "33",
+                        "display_position": "SF,PF",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/eDR56I3vYcbYAhMyOvS_RQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/10065.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/eDR56I3vYcbYAhMyOvS_RQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/10065.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "SF",
+                        "eligible_positions": {
+                          "position": [
+                            "SF",
+                            "PF",
+                            "F",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "C"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "player_notes_last_timestamp": "1798089960",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-25",
+                          "position": "BN",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.6219",
+                        "player_id": "6219",
+                        "name": {
+                          "full": "Nic Claxton",
+                          "first": "Nic",
+                          "last": "Claxton",
+                          "ascii_first": "Nic",
+                          "ascii_last": "Claxton"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/6219",
+                        "editorial_player_key": "nba.p.6219",
+                        "editorial_team_key": "nba.t.4",
+                        "editorial_team_full_name": "Chicago Bulls",
+                        "editorial_team_abbr": "CHI",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/chicago/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "9",
+                        "display_position": "C",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/R3dDlrolVWiIWej0mxQnGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6219.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/R3dDlrolVWiIWej0mxQnGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6219.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "C",
+                        "eligible_positions": {
+                          "position": [
+                            "C",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "SF",
+                            "PF"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "player_notes_last_timestamp": "1797952587",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-25",
+                          "position": "BN",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
                         "player_key": "478.p.6169",
                         "player_id": "6169",
                         "name": {
@@ -7604,62 +7718,7 @@
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
-                          "position": "BN",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
-                        "player_key": "478.p.10065",
-                        "player_id": "10065",
-                        "name": {
-                          "full": "Toumani Camara",
-                          "first": "Toumani",
-                          "last": "Camara",
-                          "ascii_first": "Toumani",
-                          "ascii_last": "Camara"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/10065",
-                        "editorial_player_key": "nba.p.10065",
-                        "editorial_team_key": "nba.t.22",
-                        "editorial_team_full_name": "Portland Trail Blazers",
-                        "editorial_team_abbr": "POR",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/portland/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "33",
-                        "display_position": "SF,PF",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/eDR56I3vYcbYAhMyOvS_RQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/10065.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/eDR56I3vYcbYAhMyOvS_RQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/10065.1.png",
-                        "is_undroppable": "0",
-                        "position_type": "P",
-                        "primary_position": "SF",
-                        "eligible_positions": {
-                          "position": [
-                            "SF",
-                            "PF",
-                            "F",
-                            "Util"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
-                          "position": [
-                            "PG",
-                            "SG",
-                            "C"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798089960",
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-25",
-                          "position": "BN",
+                          "position": "IL",
                           "is_flex": "0"
                         }
                       },
@@ -7779,7 +7838,7 @@
                       }
                     ],
                     "_attributes": {
-                      "count": "15"
+                      "count": "16"
                     }
                   }
                 }
@@ -7870,7 +7929,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798090456",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798246882",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -7927,7 +7987,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798228912",
+                        "player_notes_last_timestamp": "1798260421",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -8369,7 +8429,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798087892",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798258119",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -8659,9 +8720,6 @@
                           "ascii_last": "Curry"
                         },
                         "url": "https://sports.yahoo.com/nba/players/4612",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Elbow",
                         "editorial_player_key": "nba.p.4612",
                         "editorial_team_key": "nba.t.9",
                         "editorial_team_full_name": "Golden State Warriors",
@@ -8699,7 +8757,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798159406",
+                        "player_notes_last_timestamp": "1798251634",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -8885,6 +8943,9 @@
                           "ascii_last": "Markkanen"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5769",
+                        "status": "Q",
+                        "status_full": "Questionable",
+                        "injury_note": "Calf",
                         "editorial_player_key": "nba.p.5769",
                         "editorial_team_key": "nba.t.26",
                         "editorial_team_full_name": "Utah Jazz",
@@ -8921,7 +8982,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798134370",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798244496",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -8977,7 +9039,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798131054",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798263085",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -9104,8 +9167,8 @@
                           "ascii_last": "Garland"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6167",
-                        "status": "Q",
-                        "status_full": "Questionable",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
                         "injury_note": "Ankle",
                         "editorial_player_key": "nba.p.6167",
                         "editorial_team_key": "nba.t.12",
@@ -9131,7 +9194,8 @@
                           "position": [
                             "PG",
                             "G",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -9143,7 +9207,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798127945",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798249432",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -9757,7 +9822,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798150313",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798245951",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10088,7 +10154,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798083935",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798263212",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10466,7 +10533,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1797904528",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798247759",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10522,7 +10590,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798135423",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798247297",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10690,7 +10759,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798234901",
+                        "player_notes_last_timestamp": "1798247421",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10744,7 +10813,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798091752",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798247566",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -10906,7 +10976,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798114834",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798257454",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -12359,7 +12430,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798115631",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798258268",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -12583,7 +12655,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798233716",
+                        "player_notes_last_timestamp": "1798246673",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -12748,7 +12820,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798213903",
+                        "player_notes_last_timestamp": "1798246395",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -13308,7 +13380,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798241536",
+                        "player_notes_last_timestamp": "1798258441",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -13418,7 +13490,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1797909437",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798262600",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-25",
@@ -14014,7 +14087,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams;out=roster",
-          "time": "148.20289611816ms",
+          "time": "115.64993858337ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -14062,6 +14135,39 @@
           "is_playoff_game": "0",
           "transactions": {
             "transaction": [
+              {
+                "transaction_key": "478.l.10203.tr.383",
+                "transaction_id": "383",
+                "type": "add",
+                "status": "successful",
+                "timestamp": "1798261460",
+                "players": {
+                  "player": {
+                    "player_key": "478.p.6219",
+                    "player_id": "6219",
+                    "name": {
+                      "full": "Nic Claxton",
+                      "first": "Nic",
+                      "last": "Claxton",
+                      "ascii_first": "Nic",
+                      "ascii_last": "Claxton"
+                    },
+                    "editorial_team_abbr": "CHI",
+                    "display_position": "C",
+                    "position_type": "P",
+                    "transaction_data": {
+                      "type": "add",
+                      "source_type": "freeagents",
+                      "destination_type": "team",
+                      "destination_team_key": "478.l.10203.t.5",
+                      "destination_team_name": "屌腸隊"
+                    }
+                  },
+                  "_attributes": {
+                    "count": "1"
+                  }
+                }
+              },
               {
                 "transaction_key": "478.l.10203.tr.382",
                 "transaction_id": "382",
@@ -30065,14 +30171,14 @@
               }
             ],
             "_attributes": {
-              "count": "375"
+              "count": "376"
             }
           }
         },
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/transactions",
-          "time": "65.191030502319ms",
+          "time": "60.232877731323ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -30168,7 +30274,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798233716"
+                "player_notes_last_timestamp": "1798246673"
               },
               {
                 "player_key": "478.p.4244",
@@ -30718,9 +30824,6 @@
                   "ascii_last": "Curry"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4612",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Elbow",
                 "editorial_player_key": "nba.p.4612",
                 "editorial_team_key": "nba.t.9",
                 "editorial_team_full_name": "Golden State Warriors",
@@ -30758,7 +30861,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798159406"
+                "player_notes_last_timestamp": "1798251634"
               },
               {
                 "player_key": "478.p.4614",
@@ -31255,7 +31358,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798131054"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798263085"
               },
               {
                 "player_key": "478.p.4896",
@@ -31368,7 +31472,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;start=0;count=25",
-          "time": "53.673982620239ms",
+          "time": "25.088787078857ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -31464,7 +31568,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798233716"
+                "player_notes_last_timestamp": "1798246673"
               },
               {
                 "player_key": "478.p.4244",
@@ -32014,9 +32118,6 @@
                   "ascii_last": "Curry"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4612",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Elbow",
                 "editorial_player_key": "nba.p.4612",
                 "editorial_team_key": "nba.t.9",
                 "editorial_team_full_name": "Golden State Warriors",
@@ -32054,7 +32155,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798159406"
+                "player_notes_last_timestamp": "1798251634"
               },
               {
                 "player_key": "478.p.4614",
@@ -32551,7 +32652,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798131054"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798263085"
               },
               {
                 "player_key": "478.p.4896",
@@ -32959,9 +33061,7 @@
                     "SF",
                     "C"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797381684"
+                }
               },
               {
                 "player_key": "478.p.5015",
@@ -33022,7 +33122,6 @@
                 "url": "https://sports.yahoo.com/nba/players/5069",
                 "status": "O",
                 "status_full": "Out (short-term injury)",
-                "injury_note": "Abdomen",
                 "editorial_player_key": "nba.p.5069",
                 "editorial_team_key": "nba.t.9",
                 "editorial_team_full_name": "Golden State Warriors",
@@ -33061,7 +33160,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798159714"
+                "player_notes_last_timestamp": "1798258970"
               },
               {
                 "player_key": "478.p.5073",
@@ -33551,7 +33650,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798087892"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798258119"
               },
               {
                 "player_key": "478.p.5245",
@@ -34060,6 +34160,9 @@
                   "ascii_last": "Nurkić"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5327",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Foot",
                 "editorial_player_key": "nba.p.5327",
                 "editorial_team_key": "nba.t.26",
                 "editorial_team_full_name": "Utah Jazz",
@@ -34095,7 +34198,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798071838"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798244147"
               },
               {
                 "player_key": "478.p.5330",
@@ -35512,7 +35616,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798086309"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798247058"
               },
               {
                 "player_key": "478.p.5636",
@@ -36354,7 +36459,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797960788"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798254544"
               },
               {
                 "player_key": "478.p.5754",
@@ -36404,7 +36510,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798150313"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798245951"
               },
               {
                 "player_key": "478.p.5763",
@@ -36552,7 +36659,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798236132"
+                "player_notes_last_timestamp": "1798263375"
               },
               {
                 "player_key": "478.p.5767",
@@ -36667,6 +36774,9 @@
                   "ascii_last": "Markkanen"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5769",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Calf",
                 "editorial_player_key": "nba.p.5769",
                 "editorial_team_key": "nba.t.26",
                 "editorial_team_full_name": "Utah Jazz",
@@ -36703,7 +36813,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798134370"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798244496"
               },
               {
                 "player_key": "478.p.5823",
@@ -37095,7 +37206,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797909437"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262600"
               },
               {
                 "player_key": "478.p.5840",
@@ -37389,7 +37501,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798114834"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798257454"
               },
               {
                 "player_key": "478.p.5858",
@@ -37637,7 +37750,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798071383"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798260559"
               },
               {
                 "player_key": "478.p.5905",
@@ -38223,7 +38337,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798132952"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262456"
               },
               {
                 "player_key": "478.p.6022",
@@ -38272,7 +38387,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798114571"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262805"
               },
               {
                 "player_key": "478.p.6023",
@@ -38471,7 +38587,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798241536"
+                "player_notes_last_timestamp": "1798258441"
               },
               {
                 "player_key": "478.p.6029",
@@ -39269,7 +39385,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798159933"
               },
               {
@@ -39776,8 +39891,8 @@
                   "ascii_last": "Garland"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6167",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Ankle",
                 "editorial_player_key": "nba.p.6167",
                 "editorial_team_key": "nba.t.12",
@@ -39803,7 +39918,8 @@
                   "position": [
                     "PG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -39815,7 +39931,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798127945"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798249432"
               },
               {
                 "player_key": "478.p.6169",
@@ -40278,7 +40395,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797904528"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798247759"
               },
               {
                 "player_key": "478.p.6210",
@@ -41462,7 +41580,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798115724"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798257671"
               },
               {
                 "player_key": "478.p.6396",
@@ -41866,7 +41985,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798228912"
+                "player_notes_last_timestamp": "1798260421"
               },
               {
                 "player_key": "478.p.6404",
@@ -42121,7 +42240,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797964457"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798243491"
               },
               {
                 "player_key": "478.p.6411",
@@ -42269,7 +42389,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798213903"
+                "player_notes_last_timestamp": "1798246395"
               },
               {
                 "player_key": "478.p.6414",
@@ -42467,7 +42587,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798083935"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798263212"
               },
               {
                 "player_key": "478.p.6422",
@@ -42713,7 +42834,10 @@
                     "SF",
                     "PF"
                   ]
-                }
+                },
+                "has_player_notes": "1",
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262802"
               },
               {
                 "player_key": "478.p.6441",
@@ -43429,7 +43553,6 @@
                 "url": "https://sports.yahoo.com/nba/players/6549",
                 "status": "O",
                 "status_full": "Out (short-term injury)",
-                "injury_note": "Foot",
                 "editorial_player_key": "nba.p.6549",
                 "editorial_team_key": "nba.t.16",
                 "editorial_team_full_name": "Minnesota Timberwolves",
@@ -43933,8 +44056,8 @@
                   "ascii_last": "Jackson"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6564",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Illness",
                 "editorial_player_key": "nba.p.6564",
                 "editorial_team_key": "nba.t.12",
@@ -43959,7 +44082,8 @@
                 "eligible_positions": {
                   "position": [
                     "C",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -43971,7 +44095,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797988120"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798249093"
               },
               {
                 "player_key": "478.p.6567",
@@ -44022,7 +44147,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798234901"
+                "player_notes_last_timestamp": "1798247421"
               },
               {
                 "player_key": "478.p.6568",
@@ -44037,7 +44162,6 @@
                 "url": "https://sports.yahoo.com/nba/players/6568",
                 "status": "O",
                 "status_full": "Out (short-term injury)",
-                "injury_note": "Ankle",
                 "editorial_player_key": "nba.p.6568",
                 "editorial_team_key": "nba.t.16",
                 "editorial_team_full_name": "Minnesota Timberwolves",
@@ -44420,7 +44544,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798115631"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798258268"
               },
               {
                 "player_key": "478.p.6581",
@@ -44713,7 +44838,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798070870"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798263591"
               },
               {
                 "player_key": "478.p.6595",
@@ -45058,7 +45184,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798135423"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798247297"
               },
               {
                 "player_key": "478.p.6613",
@@ -45105,7 +45232,10 @@
                     "PF",
                     "C"
                   ]
-                }
+                },
+                "has_player_notes": "1",
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262281"
               },
               {
                 "player_key": "478.p.6614",
@@ -45297,7 +45427,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797640144"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798263491"
               },
               {
                 "player_key": "478.p.6621",
@@ -46753,7 +46884,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798091752"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798247566"
               },
               {
                 "player_key": "478.p.6713",
@@ -48733,7 +48865,10 @@
                     "SG",
                     "C"
                   ]
-                }
+                },
+                "has_player_notes": "1",
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798262933"
               },
               {
                 "player_key": "478.p.6772",
@@ -50425,6 +50560,8 @@
                   "ascii_last": "Clark"
                 },
                 "url": "https://sports.yahoo.com/nba/players/10086",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "editorial_player_key": "nba.p.10086",
                 "editorial_team_key": "nba.t.16",
                 "editorial_team_full_name": "Minnesota Timberwolves",
@@ -50451,7 +50588,8 @@
                     "G",
                     "SF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -50462,7 +50600,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797530427"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798253403"
               },
               {
                 "player_key": "478.p.10087",
@@ -53515,7 +53654,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798114704"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798257092"
               },
               {
                 "player_key": "478.p.10277",
@@ -53683,7 +53823,6 @@
                 "url": "https://sports.yahoo.com/nba/players/10280",
                 "status": "O",
                 "status_full": "Out (short-term injury)",
-                "injury_note": "Wrist",
                 "editorial_player_key": "nba.p.10280",
                 "editorial_team_key": "nba.t.16",
                 "editorial_team_full_name": "Minnesota Timberwolves",
@@ -54905,7 +55044,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797980923"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798247944"
               },
               {
                 "player_key": "478.p.10309",
@@ -56182,7 +56322,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;sort_type=date;sort_date=2026-12-26;start=0;count=500",
-          "time": "197.43800163269ms",
+          "time": "183.47477912903ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -57321,12 +57461,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -57778,7 +57918,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=1",
-          "time": "94.210863113403ms",
+          "time": "77.085971832275ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -58761,12 +58901,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -59375,7 +59515,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=2",
-          "time": "79.895973205566ms",
+          "time": "88.274002075195ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -60102,12 +60242,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -60972,7 +61112,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=3",
-          "time": "94.634056091309ms",
+          "time": "80.501079559326ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -61856,12 +61996,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -62569,7 +62709,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=4",
-          "time": "93.064069747925ms",
+          "time": "95.499038696289ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -63040,12 +63180,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -64166,7 +64306,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=5",
-          "time": "103.33514213562ms",
+          "time": "77.193975448608ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -64381,12 +64521,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -65763,7 +65903,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=6",
-          "time": "114.71700668335ms",
+          "time": "84.651947021484ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -66391,12 +66531,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -67360,7 +67500,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=7",
-          "time": "98.726987838745ms",
+          "time": "93.590974807739ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -68244,12 +68384,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -68957,7 +69097,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=8",
-          "time": "86.88497543335ms",
+          "time": "99.584817886353ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -69027,7 +69167,7 @@
                       },
                       {
                         "stat_id": "10",
-                        "is_tied": "1"
+                        "winner_team_key": "478.l.10203.t.1"
                       },
                       {
                         "stat_id": "12",
@@ -69097,47 +69237,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "164/314"
+                                "value": "185/366"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".522"
+                                "value": ".505"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "66/94"
+                                "value": "77/107"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".702"
+                                "value": ".720"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "47"
+                                "value": "55"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "441"
+                                "value": "502"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "136"
+                                "value": "155"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "98"
+                                "value": "110"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "14"
+                                "value": "19"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "16"
+                                "value": "18"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "57"
+                                "value": "62"
                               }
                             ]
                           }
@@ -69145,15 +69285,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "6"
+                          "total": "7"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
+                            "remaining_games": "15",
                             "live_games": "1",
-                            "completed_games": "23"
+                            "completed_games": "27"
                           }
                         }
                       },
@@ -69196,7 +69336,7 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "146/307"
+                                "value": "156/328"
                               },
                               {
                                 "stat_id": "5",
@@ -69204,39 +69344,39 @@
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "49/70"
+                                "value": "50/72"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".700"
+                                "value": ".694"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "47"
+                                "value": "50"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "388"
+                                "value": "412"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "119"
+                                "value": "132"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "85"
+                                "value": "92"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "24"
+                                "value": "25"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "11"
+                                "value": "13"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "43"
+                                "value": "48"
                               }
                             ]
                           }
@@ -69250,9 +69390,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "11",
-                            "live_games": "2",
-                            "completed_games": "24"
+                            "remaining_games": "10",
+                            "live_games": "0",
+                            "completed_games": "27"
                           }
                         }
                       }
@@ -69286,7 +69426,7 @@
                       },
                       {
                         "stat_id": "12",
-                        "winner_team_key": "478.l.10203.t.2"
+                        "winner_team_key": "478.l.10203.t.8"
                       },
                       {
                         "stat_id": "15",
@@ -69351,15 +69491,15 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "109/238"
+                                "value": "109/240"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".458"
+                                "value": ".454"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "46/68"
+                                "value": "48/71"
                               },
                               {
                                 "stat_id": "8",
@@ -69371,7 +69511,7 @@
                               },
                               {
                                 "stat_id": "12",
-                                "value": "300"
+                                "value": "302"
                               },
                               {
                                 "stat_id": "15",
@@ -69379,11 +69519,11 @@
                               },
                               {
                                 "stat_id": "16",
-                                "value": "67"
+                                "value": "68"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "24"
+                                "value": "25"
                               },
                               {
                                 "stat_id": "18",
@@ -69399,15 +69539,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
                             "remaining_games": "16",
-                            "live_games": "1",
-                            "completed_games": "22"
+                            "live_games": "0",
+                            "completed_games": "23"
                           }
                         }
                       },
@@ -69450,39 +69590,39 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "89/209"
+                                "value": "107/246"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".426"
+                                "value": ".435"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "63/78"
+                                "value": "66/81"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".808"
+                                "value": ".815"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "25"
+                                "value": "28"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "266"
+                                "value": "308"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "109"
+                                "value": "119"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "69"
+                                "value": "77"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "18"
+                                "value": "20"
                               },
                               {
                                 "stat_id": "18",
@@ -69490,7 +69630,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "34"
+                                "value": "40"
                               }
                             ]
                           }
@@ -69498,15 +69638,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "3"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "19",
-                            "live_games": "0",
-                            "completed_games": "22"
+                            "remaining_games": "16",
+                            "live_games": "1",
+                            "completed_games": "24"
                           }
                         }
                       }
@@ -69605,47 +69745,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "111/235"
+                                "value": "117/246"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".472"
+                                "value": ".476"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "53/71"
+                                "value": "55/73"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".746"
+                                "value": ".753"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "33"
+                                "value": "34"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "308"
+                                "value": "323"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "130"
+                                "value": "135"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "91"
+                                "value": "93"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "21"
+                                "value": "23"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "12"
+                                "value": "13"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "53"
+                                "value": "54"
                               }
                             ]
                           }
@@ -69659,9 +69799,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
-                            "completed_games": "24"
+                            "remaining_games": "15",
+                            "live_games": "1",
+                            "completed_games": "25"
                           }
                         }
                       },
@@ -69704,35 +69844,35 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "96/229"
+                                "value": "100/237"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".419"
+                                "value": ".422"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "56/82"
+                                "value": "60/88"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".683"
+                                "value": ".682"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "23"
+                                "value": "24"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "271"
+                                "value": "284"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "118"
+                                "value": "132"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "71"
+                                "value": "76"
                               },
                               {
                                 "stat_id": "17",
@@ -69744,7 +69884,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "35"
+                                "value": "41"
                               }
                             ]
                           }
@@ -69758,9 +69898,9 @@
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
-                            "live_games": "1",
-                            "completed_games": "21"
+                            "remaining_games": "17",
+                            "live_games": "0",
+                            "completed_games": "23"
                           }
                         }
                       }
@@ -69782,7 +69922,7 @@
                     "stat_winner": [
                       {
                         "stat_id": "5",
-                        "winner_team_key": "478.l.10203.t.9"
+                        "winner_team_key": "478.l.10203.t.4"
                       },
                       {
                         "stat_id": "8",
@@ -69859,47 +69999,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "122/287"
+                                "value": "142/321"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".425"
+                                "value": ".442"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "50/64"
+                                "value": "59/74"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".781"
+                                "value": ".797"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "48"
+                                "value": "53"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "342"
+                                "value": "396"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "111"
+                                "value": "120"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "92"
+                                "value": "102"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "23"
+                                "value": "28"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "18"
+                                "value": "21"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "52"
+                                "value": "57"
                               }
                             ]
                           }
@@ -69907,15 +70047,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "6"
+                          "total": "7"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "19",
-                            "live_games": "0",
-                            "completed_games": "21"
+                            "remaining_games": "17",
+                            "live_games": "1",
+                            "completed_games": "23"
                           }
                         }
                       },
@@ -69958,47 +70098,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "95/213"
+                                "value": "99/230"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".446"
+                                "value": ".430"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "48/69"
+                                "value": "49/71"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".696"
+                                "value": ".690"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "32"
+                                "value": "34"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "270"
+                                "value": "281"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "112"
+                                "value": "125"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "64"
+                                "value": "66"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "13"
+                                "value": "17"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "15"
+                                "value": "16"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "44"
+                                "value": "50"
                               }
                             ]
                           }
@@ -70006,15 +70146,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "3"
+                          "total": "2"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "12",
-                            "live_games": "7",
-                            "completed_games": "23"
+                            "remaining_games": "11",
+                            "live_games": "0",
+                            "completed_games": "31"
                           }
                         }
                       }
@@ -70052,7 +70192,7 @@
                       },
                       {
                         "stat_id": "15",
-                        "winner_team_key": "478.l.10203.t.12"
+                        "winner_team_key": "478.l.10203.t.5"
                       },
                       {
                         "stat_id": "16",
@@ -70087,12 +70227,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -70113,47 +70253,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "129/278"
+                                "value": "151/322"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".464"
+                                "value": ".469"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "63/73"
+                                "value": "76/91"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".863"
+                                "value": ".835"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "44"
+                                "value": "50"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "365"
+                                "value": "428"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "126"
+                                "value": "153"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "102"
+                                "value": "117"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "28"
+                                "value": "35"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "13"
+                                "value": "16"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "41"
+                                "value": "48"
                               }
                             ]
                           }
@@ -70161,15 +70301,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "6"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "14",
-                            "live_games": "0",
-                            "completed_games": "24"
+                            "remaining_games": "11",
+                            "live_games": "2",
+                            "completed_games": "25"
                           }
                         }
                       },
@@ -70212,47 +70352,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "152/332"
+                                "value": "163/359"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".458"
+                                "value": ".454"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "61/69"
+                                "value": "64/75"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".884"
+                                "value": ".853"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "52"
+                                "value": "57"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "417"
+                                "value": "447"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "136"
+                                "value": "149"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "91"
+                                "value": "105"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "17"
+                                "value": "20"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "9"
+                                "value": "10"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "47"
+                                "value": "51"
                               }
                             ]
                           }
@@ -70260,15 +70400,15 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "4"
+                          "total": "3"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "18",
-                            "live_games": "0",
-                            "completed_games": "26"
+                            "remaining_games": "16",
+                            "live_games": "1",
+                            "completed_games": "28"
                           }
                         }
                       }
@@ -70322,7 +70462,7 @@
                       },
                       {
                         "stat_id": "19",
-                        "winner_team_key": "478.l.10203.t.7"
+                        "winner_team_key": "478.l.10203.t.10"
                       }
                     ]
                   },
@@ -70367,47 +70507,47 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "108/216"
+                                "value": "114/231"
                               },
                               {
                                 "stat_id": "5",
-                                "value": ".500"
+                                "value": ".494"
                               },
                               {
                                 "stat_id": "9007006",
-                                "value": "53/66"
+                                "value": "60/73"
                               },
                               {
                                 "stat_id": "8",
-                                "value": ".803"
+                                "value": ".822"
                               },
                               {
                                 "stat_id": "10",
-                                "value": "41"
+                                "value": "45"
                               },
                               {
                                 "stat_id": "12",
-                                "value": "310"
+                                "value": "333"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "93"
+                                "value": "97"
                               },
                               {
                                 "stat_id": "16",
-                                "value": "70"
+                                "value": "75"
                               },
                               {
                                 "stat_id": "17",
-                                "value": "32"
+                                "value": "36"
                               },
                               {
                                 "stat_id": "18",
-                                "value": "13"
+                                "value": "14"
                               },
                               {
                                 "stat_id": "19",
-                                "value": "30"
+                                "value": "37"
                               }
                             ]
                           }
@@ -70415,14 +70555,14 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "5"
+                          "total": "4"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
+                            "remaining_games": "12",
+                            "live_games": "2",
                             "completed_games": "22"
                           }
                         }
@@ -70466,7 +70606,7 @@
                             "stat": [
                               {
                                 "stat_id": "9004003",
-                                "value": "95/182"
+                                "value": "96/184"
                               },
                               {
                                 "stat_id": "5",
@@ -70486,11 +70626,11 @@
                               },
                               {
                                 "stat_id": "12",
-                                "value": "293"
+                                "value": "295"
                               },
                               {
                                 "stat_id": "15",
-                                "value": "98"
+                                "value": "100"
                               },
                               {
                                 "stat_id": "16",
@@ -70506,7 +70646,7 @@
                               },
                               {
                                 "stat_id": "19",
-                                "value": "34"
+                                "value": "35"
                               }
                             ]
                           }
@@ -70514,14 +70654,14 @@
                         "team_points": {
                           "coverage_type": "week",
                           "week": "9",
-                          "total": "4"
+                          "total": "5"
                         },
                         "team_remaining_games": {
                           "coverage_type": "week",
                           "week": "9",
                           "total": {
-                            "remaining_games": "16",
-                            "live_games": "0",
+                            "remaining_games": "15",
+                            "live_games": "1",
                             "completed_games": "21"
                           }
                         }
@@ -70542,7 +70682,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=9",
-          "time": "100.82411766052ms",
+          "time": "77.416181564331ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -71223,7 +71363,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "31",
+                            "remaining_games": "35",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -71258,12 +71398,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -71766,7 +71906,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -71887,7 +72027,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=10",
-          "time": "83.3899974823ms",
+          "time": "79.456090927124ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -72568,7 +72708,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "35",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -72817,12 +72957,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -72996,7 +73136,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -73232,7 +73372,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=11",
-          "time": "103.69300842285ms",
+          "time": "71.236133575439ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -74127,7 +74267,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "40",
+                            "remaining_games": "37",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74162,12 +74302,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -74555,7 +74695,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "35",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74577,7 +74717,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=12",
-          "time": "97.916126251221ms",
+          "time": "66.165924072266ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -75044,7 +75184,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "31",
+                            "remaining_games": "35",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -75258,7 +75398,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -75392,12 +75532,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -75922,7 +76062,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=13",
-          "time": "85.313081741333ms",
+          "time": "81.885814666748ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -76175,7 +76315,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "37",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -76523,12 +76663,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -77146,7 +77286,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "34",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77267,7 +77407,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=14",
-          "time": "90.69299697876ms",
+          "time": "67.28982925415ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -77734,7 +77874,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "38",
+                            "remaining_games": "34",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77983,12 +78123,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -78376,7 +78516,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "34",
+                            "remaining_games": "38",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78612,7 +78752,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=15",
-          "time": "92.822074890137ms",
+          "time": "72.32403755188ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78865,7 +79005,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78999,12 +79139,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -79935,7 +80075,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "29",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -79957,7 +80097,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=16",
-          "time": "96.771001815796ms",
+          "time": "74.306964874268ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -80130,12 +80270,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -80852,7 +80992,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "38",
+                            "remaining_games": "34",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81066,7 +81206,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "38",
+                            "remaining_games": "42",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81302,7 +81442,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=17",
-          "time": "93.088865280151ms",
+          "time": "84.345817565918ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -81804,12 +81944,12 @@
                         },
                         "waiver_priority": "12",
                         "faab_balance": "74",
-                        "number_of_moves": "26",
+                        "number_of_moves": "27",
                         "number_of_trades": "1",
                         "roster_adds": {
                           "coverage_type": "week",
                           "coverage_value": "9",
-                          "value": "2"
+                          "value": "3"
                         },
                         "league_scoring_type": "head",
                         "draft_position": "1",
@@ -82098,7 +82238,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "34",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82625,7 +82765,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "27",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82647,7 +82787,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=18",
-          "time": "90.301990509033ms",
+          "time": "69.755792617798ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82701,7 +82841,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=19",
-          "time": "23.880004882812ms",
+          "time": "21.20304107666ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82755,7 +82895,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=20",
-          "time": "20.631074905396ms",
+          "time": "22.246837615967ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82809,7 +82949,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=21",
-          "time": "19.150972366333ms",
+          "time": "21.969079971313ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82865,7 +83005,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=22",
-          "time": "12.273073196411ms",
+          "time": "17.107009887695ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82921,7 +83061,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=23",
-          "time": "11.963129043579ms",
+          "time": "16.074180603027ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -82977,7 +83117,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=24",
-          "time": "13.264179229736ms",
+          "time": "12.537956237793ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -83033,7 +83173,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=25",
-          "time": "12.882947921753ms",
+          "time": "12.595891952515ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
