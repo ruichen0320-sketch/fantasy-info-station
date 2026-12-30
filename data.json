@@ -1,6 +1,6 @@
 {
   "league_id": "10203",
-  "updated_at": "2026-12-30T16:13:49.948960+00:00",
+  "updated_at": "2026-12-30T22:12:43.283962+00:00",
   "endpoints": {
     "standings": {
       "ok": true,
@@ -1268,7 +1268,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/standings",
-          "time": "49.76487159729ms",
+          "time": "55.557012557983ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -1716,7 +1716,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "30",
+                            "remaining_games": "27",
                             "live_games": "0",
                             "completed_games": "12"
                           }
@@ -1970,7 +1970,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "12"
                           }
@@ -2224,7 +2224,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "10"
                           }
@@ -2323,7 +2323,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "17",
+                            "remaining_games": "20",
                             "live_games": "0",
                             "completed_games": "10"
                           }
@@ -2577,7 +2577,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "25",
+                            "remaining_games": "22",
                             "live_games": "0",
                             "completed_games": "13"
                           }
@@ -2732,7 +2732,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "17",
+                            "remaining_games": "20",
                             "live_games": "0",
                             "completed_games": "11"
                           }
@@ -2853,7 +2853,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard",
-          "time": "86.17901802063ms",
+          "time": "78.693151473999ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3307,7 +3307,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams",
-          "time": "48.510074615479ms",
+          "time": "44.536113739014ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -3628,9 +3628,6 @@
                           "ascii_last": "Brown"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5602",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Hamstring",
                         "editorial_player_key": "nba.p.5602",
                         "editorial_team_key": "nba.t.20",
                         "editorial_team_full_name": "Philadelphia 76ers",
@@ -3669,7 +3666,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798578254",
+                        "player_notes_last_timestamp": "1798662812",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -3779,7 +3776,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798414146",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798647343",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -3889,7 +3887,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798601806",
+                        "player_notes_last_timestamp": "1798647490",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -4110,7 +4108,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798343942",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798657970",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -4440,7 +4439,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798459283",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798648772",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -4722,7 +4722,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798577499",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5061,7 +5060,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798572787",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5127,6 +5125,9 @@
                           "ascii_last": "VanVleet"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5727",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Knee",
                         "editorial_player_key": "nba.p.5727",
                         "editorial_team_key": "nba.t.10",
                         "editorial_team_full_name": "Houston Rockets",
@@ -5151,7 +5152,8 @@
                           "position": [
                             "PG",
                             "G",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -5163,7 +5165,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1797866227",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798665829",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -5331,7 +5334,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798562898",
                         "selected_position": {
                           "coverage_type": "date",
@@ -5443,7 +5445,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798482026",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798658859",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -5663,7 +5666,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798127807",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798650017",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -5832,7 +5836,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798602970",
+                        "player_notes_last_timestamp": "1798649528",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -6238,6 +6242,9 @@
                           "ascii_last": "Porter Jr."
                         },
                         "url": "https://sports.yahoo.com/nba/players/6025",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Illness",
                         "editorial_player_key": "nba.p.6025",
                         "editorial_team_key": "nba.t.3",
                         "editorial_team_full_name": "New Orleans Pelicans",
@@ -6265,7 +6272,8 @@
                             "SF",
                             "PF",
                             "F",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -6275,7 +6283,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798558648",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798668493",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -6386,7 +6395,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798473203",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798658204",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -6836,7 +6846,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798577348",
                         "selected_position": {
                           "coverage_type": "date",
@@ -7051,7 +7060,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798562081",
                         "selected_position": {
                           "coverage_type": "date",
@@ -7110,7 +7118,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798579915",
                         "selected_position": {
                           "coverage_type": "date",
@@ -7175,66 +7182,6 @@
                         }
                       },
                       {
-                        "player_key": "478.p.10272",
-                        "player_id": "10272",
-                        "name": {
-                          "full": "Kyshawn George",
-                          "first": "Kyshawn",
-                          "last": "George",
-                          "ascii_first": "Kyshawn",
-                          "ascii_last": "George"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/10272",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Groin",
-                        "editorial_player_key": "nba.p.10272",
-                        "editorial_team_key": "nba.t.27",
-                        "editorial_team_full_name": "Washington Wizards",
-                        "editorial_team_abbr": "WAS",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/washington/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "18",
-                        "display_position": "SG,SF,PF",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/pFpkGWUeemxp2j7w8G1CYg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10272.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/pFpkGWUeemxp2j7w8G1CYg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10272.1.png",
-                        "is_undroppable": "0",
-                        "position_type": "P",
-                        "primary_position": "SG",
-                        "eligible_positions": {
-                          "position": [
-                            "SG",
-                            "G",
-                            "SF",
-                            "PF",
-                            "F",
-                            "Util"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
-                          "position": [
-                            "PG",
-                            "C"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798582090",
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-30",
-                          "position": "SF",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
                         "player_key": "478.p.10065",
                         "player_id": "10065",
                         "name": {
@@ -7281,8 +7228,63 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798562672",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-30",
+                          "position": "SF",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.4901",
+                        "player_id": "4901",
+                        "name": {
+                          "full": "Tobias Harris",
+                          "first": "Tobias",
+                          "last": "Harris",
+                          "ascii_first": "Tobias",
+                          "ascii_last": "Harris"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/4901",
+                        "editorial_player_key": "nba.p.4901",
+                        "editorial_team_key": "nba.t.24",
+                        "editorial_team_full_name": "San Antonio Spurs",
+                        "editorial_team_abbr": "SAS",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/san-antonio/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "23",
+                        "display_position": "PF",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/.oqbQCm3B61SlRdh1LriZQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/4901.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/.oqbQCm3B61SlRdh1LriZQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/4901.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "PF",
+                        "eligible_positions": {
+                          "position": [
+                            "PF",
+                            "F",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "SF",
+                            "C"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798652793",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -7356,6 +7358,9 @@
                           "ascii_last": "Claxton"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6219",
+                        "status": "P",
+                        "status_full": "Probable",
+                        "injury_note": "Foot",
                         "editorial_player_key": "nba.p.6219",
                         "editorial_team_key": "nba.t.4",
                         "editorial_team_full_name": "Chicago Bulls",
@@ -7392,7 +7397,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798605047",
+                        "player_notes_last_timestamp": "1798655785",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -7503,7 +7508,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798608291",
+                        "player_notes_last_timestamp": "1798647954",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -7512,40 +7517,39 @@
                         }
                       },
                       {
-                        "player_key": "478.p.4901",
-                        "player_id": "4901",
+                        "player_key": "478.p.5352",
+                        "player_id": "5352",
                         "name": {
-                          "full": "Tobias Harris",
-                          "first": "Tobias",
-                          "last": "Harris",
-                          "ascii_first": "Tobias",
-                          "ascii_last": "Harris"
+                          "full": "Nikola Jokić",
+                          "first": "Nikola",
+                          "last": "Jokić",
+                          "ascii_first": "Nikola",
+                          "ascii_last": "Jokić"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/4901",
-                        "editorial_player_key": "nba.p.4901",
-                        "editorial_team_key": "nba.t.24",
-                        "editorial_team_full_name": "San Antonio Spurs",
-                        "editorial_team_abbr": "SAS",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/san-antonio/",
+                        "url": "https://sports.yahoo.com/nba/players/5352",
+                        "editorial_player_key": "nba.p.5352",
+                        "editorial_team_key": "nba.t.7",
+                        "editorial_team_full_name": "Denver Nuggets",
+                        "editorial_team_abbr": "DEN",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/denver/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "23",
-                        "display_position": "PF",
+                        "uniform_number": "15",
+                        "display_position": "C",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/.oqbQCm3B61SlRdh1LriZQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/4901.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/v4zAdX6cZwzH_1QspiQgMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/5352.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/.oqbQCm3B61SlRdh1LriZQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/4901.1.png",
-                        "is_undroppable": "0",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/v4zAdX6cZwzH_1QspiQgMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/5352.1.png",
+                        "is_undroppable": "1",
                         "position_type": "P",
-                        "primary_position": "PF",
+                        "primary_position": "C",
                         "eligible_positions": {
                           "position": [
-                            "PF",
-                            "F",
+                            "C",
                             "Util"
                           ]
                         },
@@ -7554,11 +7558,11 @@
                             "PG",
                             "SG",
                             "SF",
-                            "C"
+                            "PF"
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1797939969",
+                        "player_notes_last_timestamp": "1798554752",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -7614,7 +7618,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798602171",
+                        "player_notes_last_timestamp": "1798647282",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -7678,56 +7682,119 @@
                         }
                       },
                       {
-                        "player_key": "478.p.5352",
-                        "player_id": "5352",
+                        "player_key": "478.p.5161",
+                        "player_id": "5161",
                         "name": {
-                          "full": "Nikola Jokić",
-                          "first": "Nikola",
-                          "last": "Jokić",
-                          "ascii_first": "Nikola",
-                          "ascii_last": "Jokić"
+                          "full": "CJ McCollum",
+                          "first": "CJ",
+                          "last": "McCollum",
+                          "ascii_first": "CJ",
+                          "ascii_last": "McCollum"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/5352",
-                        "editorial_player_key": "nba.p.5352",
-                        "editorial_team_key": "nba.t.7",
-                        "editorial_team_full_name": "Denver Nuggets",
-                        "editorial_team_abbr": "DEN",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/denver/",
+                        "url": "https://sports.yahoo.com/nba/players/5161",
+                        "editorial_player_key": "nba.p.5161",
+                        "editorial_team_key": "nba.t.1",
+                        "editorial_team_full_name": "Atlanta Hawks",
+                        "editorial_team_abbr": "ATL",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/atlanta/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "15",
-                        "display_position": "C",
+                        "uniform_number": "3",
+                        "display_position": "PG,SG",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/v4zAdX6cZwzH_1QspiQgMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/5352.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/xRBD4zL0BMMLWjryEgDxMw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/5161.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/v4zAdX6cZwzH_1QspiQgMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/5352.1.png",
-                        "is_undroppable": "1",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/xRBD4zL0BMMLWjryEgDxMw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/5161.1.png",
+                        "is_undroppable": "0",
                         "position_type": "P",
-                        "primary_position": "C",
+                        "primary_position": "PG",
                         "eligible_positions": {
                           "position": [
-                            "C",
+                            "PG",
+                            "SG",
+                            "G",
                             "Util"
                           ]
                         },
                         "eligible_positions_to_add": {
                           "position": [
-                            "PG",
-                            "SG",
                             "SF",
-                            "PF"
+                            "PF",
+                            "C"
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798554752",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798645980",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
                           "position": "BN",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.10272",
+                        "player_id": "10272",
+                        "name": {
+                          "full": "Kyshawn George",
+                          "first": "Kyshawn",
+                          "last": "George",
+                          "ascii_first": "Kyshawn",
+                          "ascii_last": "George"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/10272",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Groin",
+                        "editorial_player_key": "nba.p.10272",
+                        "editorial_team_key": "nba.t.27",
+                        "editorial_team_full_name": "Washington Wizards",
+                        "editorial_team_abbr": "WAS",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/washington/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "18",
+                        "display_position": "SG,SF,PF",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/pFpkGWUeemxp2j7w8G1CYg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10272.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/pFpkGWUeemxp2j7w8G1CYg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10272.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "SG",
+                        "eligible_positions": {
+                          "position": [
+                            "SG",
+                            "G",
+                            "SF",
+                            "PF",
+                            "F",
+                            "Util",
+                            "IL"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "C"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798655765",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-30",
+                          "position": "IL",
                           "is_flex": "0"
                         }
                       },
@@ -7782,7 +7849,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798572580",
                         "selected_position": {
                           "coverage_type": "date",
@@ -7841,62 +7907,6 @@
                             "SF"
                           ]
                         },
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-30",
-                          "position": "IL",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
-                        "player_key": "478.p.5161",
-                        "player_id": "5161",
-                        "name": {
-                          "full": "CJ McCollum",
-                          "first": "CJ",
-                          "last": "McCollum",
-                          "ascii_first": "CJ",
-                          "ascii_last": "McCollum"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/5161",
-                        "editorial_player_key": "nba.p.5161",
-                        "editorial_team_key": "nba.t.1",
-                        "editorial_team_full_name": "Atlanta Hawks",
-                        "editorial_team_abbr": "ATL",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/atlanta/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "3",
-                        "display_position": "PG,SG",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/xRBD4zL0BMMLWjryEgDxMw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/5161.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/xRBD4zL0BMMLWjryEgDxMw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/5161.1.png",
-                        "is_undroppable": "0",
-                        "position_type": "P",
-                        "primary_position": "PG",
-                        "eligible_positions": {
-                          "position": [
-                            "PG",
-                            "SG",
-                            "G",
-                            "Util"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
-                          "position": [
-                            "SF",
-                            "PF",
-                            "C"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798645980",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8111,7 +8121,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798599319",
+                        "player_notes_last_timestamp": "1798652583",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8279,7 +8289,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798260421",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798657860",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8334,7 +8345,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798608357",
+                        "player_notes_last_timestamp": "1798648007",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8443,7 +8454,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798307993",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798658608",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8555,7 +8567,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798561298",
                         "selected_position": {
                           "coverage_type": "date",
@@ -8828,7 +8839,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798457770",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798649221",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8847,8 +8859,8 @@
                           "ascii_last": "Rollins"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6734",
-                        "status": "Q",
-                        "status_full": "Questionable",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
                         "injury_note": "Back",
                         "editorial_player_key": "nba.p.6734",
                         "editorial_team_key": "nba.t.15",
@@ -8875,7 +8887,8 @@
                             "PG",
                             "SG",
                             "G",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -8887,7 +8900,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798567939",
+                        "player_notes_last_timestamp": "1798667611",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -8896,62 +8909,117 @@
                         }
                       },
                       {
-                        "player_key": "478.p.6167",
-                        "player_id": "6167",
+                        "player_key": "478.p.6707",
+                        "player_id": "6707",
                         "name": {
-                          "full": "Darius Garland",
-                          "first": "Darius",
-                          "last": "Garland",
-                          "ascii_first": "Darius",
-                          "ascii_last": "Garland"
+                          "full": "Tari Eason",
+                          "first": "Tari",
+                          "last": "Eason",
+                          "ascii_first": "Tari",
+                          "ascii_last": "Eason"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/6167",
-                        "status": "O",
-                        "status_full": "Out (short-term injury)",
-                        "injury_note": "Ankle",
-                        "editorial_player_key": "nba.p.6167",
-                        "editorial_team_key": "nba.t.12",
-                        "editorial_team_full_name": "LA Clippers",
-                        "editorial_team_abbr": "LAC",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/la-clippers/",
+                        "url": "https://sports.yahoo.com/nba/players/6707",
+                        "status": "Q",
+                        "status_full": "Questionable",
+                        "injury_note": "Thigh",
+                        "editorial_player_key": "nba.p.6707",
+                        "editorial_team_key": "nba.t.10",
+                        "editorial_team_full_name": "Houston Rockets",
+                        "editorial_team_abbr": "HOU",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/houston/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "10",
-                        "display_position": "PG",
+                        "uniform_number": "17",
+                        "display_position": "SG,SF,PF",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/bpQcSkfY4.snO4.qttQlmQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6167.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/q9C9KU6qYzUPzIwXH7PJhA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6707.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/bpQcSkfY4.snO4.qttQlmQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6167.1.png",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/q9C9KU6qYzUPzIwXH7PJhA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6707.1.png",
                         "is_undroppable": "0",
                         "position_type": "P",
-                        "primary_position": "PG",
+                        "primary_position": "SG",
                         "eligible_positions": {
                           "position": [
-                            "PG",
+                            "SG",
                             "G",
-                            "Util",
-                            "IL"
+                            "SF",
+                            "PF",
+                            "F",
+                            "Util"
                           ]
                         },
                         "eligible_positions_to_add": {
                           "position": [
-                            "SG",
-                            "SF",
-                            "PF",
+                            "PG",
                             "C"
                           ]
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798584844",
+                        "player_notes_last_timestamp": "1798665985",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
                           "position": "G",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.10462",
+                        "player_id": "10462",
+                        "name": {
+                          "full": "Ace Bailey",
+                          "first": "Ace",
+                          "last": "Bailey",
+                          "ascii_first": "Ace",
+                          "ascii_last": "Bailey"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/10462",
+                        "editorial_player_key": "nba.p.10462",
+                        "editorial_team_key": "nba.t.26",
+                        "editorial_team_full_name": "Utah Jazz",
+                        "editorial_team_abbr": "UTA",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/utah/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "19",
+                        "display_position": "SF,PF",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/ld3gLyhN_moiY9SgITlw5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10462.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/ld3gLyhN_moiY9SgITlw5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10462.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "SF",
+                        "eligible_positions": {
+                          "position": [
+                            "SF",
+                            "PF",
+                            "F",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "C"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "player_notes_last_timestamp": "1798563549",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-30",
+                          "position": "SF",
                           "is_flex": "0"
                         }
                       },
@@ -9123,38 +9191,40 @@
                         }
                       },
                       {
-                        "player_key": "478.p.6038",
-                        "player_id": "6038",
+                        "player_key": "478.p.6450",
+                        "player_id": "6450",
                         "name": {
-                          "full": "Robert Williams III",
-                          "first": "Robert",
-                          "last": "Williams III",
-                          "ascii_first": "Robert",
-                          "ascii_last": "Williams III"
+                          "full": "Paul Reed",
+                          "first": "Paul",
+                          "last": "Reed",
+                          "ascii_first": "Paul",
+                          "ascii_last": "Reed"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/6038",
-                        "editorial_player_key": "nba.p.6038",
-                        "editorial_team_key": "nba.t.22",
-                        "editorial_team_full_name": "Portland Trail Blazers",
-                        "editorial_team_abbr": "POR",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/portland/",
+                        "url": "https://sports.yahoo.com/nba/players/6450",
+                        "editorial_player_key": "nba.p.6450",
+                        "editorial_team_key": "nba.t.8",
+                        "editorial_team_full_name": "Detroit Pistons",
+                        "editorial_team_abbr": "DET",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/detroit/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "35",
-                        "display_position": "C",
+                        "uniform_number": "7",
+                        "display_position": "PF,C",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/_nvI5MzxbMm3g4J5SIzXGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/6038.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/xliC3p9evmsIgMxeQ7RB2A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/6450.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/_nvI5MzxbMm3g4J5SIzXGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/6038.1.png",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/xliC3p9evmsIgMxeQ7RB2A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/6450.1.png",
                         "is_undroppable": "0",
                         "position_type": "P",
-                        "primary_position": "C",
+                        "primary_position": "PF",
                         "eligible_positions": {
                           "position": [
+                            "PF",
+                            "F",
                             "C",
                             "Util"
                           ]
@@ -9163,12 +9233,11 @@
                           "position": [
                             "PG",
                             "SG",
-                            "SF",
-                            "PF"
+                            "SF"
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798507675",
+                        "player_notes_last_timestamp": "1798429128",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -9187,6 +9256,9 @@
                           "ascii_last": "Embiid"
                         },
                         "url": "https://sports.yahoo.com/nba/players/5294",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Ankle",
                         "editorial_player_key": "nba.p.5294",
                         "editorial_team_key": "nba.t.20",
                         "editorial_team_full_name": "Philadelphia 76ers",
@@ -9210,7 +9282,8 @@
                         "eligible_positions": {
                           "position": [
                             "C",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -9223,7 +9296,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798644149",
+                        "player_notes_last_timestamp": "1798662491",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -9279,11 +9352,67 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798457466",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798653442",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
                           "position": "Util",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.6038",
+                        "player_id": "6038",
+                        "name": {
+                          "full": "Robert Williams III",
+                          "first": "Robert",
+                          "last": "Williams III",
+                          "ascii_first": "Robert",
+                          "ascii_last": "Williams III"
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/6038",
+                        "editorial_player_key": "nba.p.6038",
+                        "editorial_team_key": "nba.t.22",
+                        "editorial_team_full_name": "Portland Trail Blazers",
+                        "editorial_team_abbr": "POR",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/portland/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "35",
+                        "display_position": "C",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/_nvI5MzxbMm3g4J5SIzXGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/6038.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/_nvI5MzxbMm3g4J5SIzXGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/11182026/6038.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "C",
+                        "eligible_positions": {
+                          "position": [
+                            "C",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "SF",
+                            "PF"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798648351",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-30",
+                          "position": "BN",
                           "is_flex": "0"
                         }
                       },
@@ -9397,169 +9526,58 @@
                         }
                       },
                       {
-                        "player_key": "478.p.10462",
-                        "player_id": "10462",
+                        "player_key": "478.p.6167",
+                        "player_id": "6167",
                         "name": {
-                          "full": "Ace Bailey",
-                          "first": "Ace",
-                          "last": "Bailey",
-                          "ascii_first": "Ace",
-                          "ascii_last": "Bailey"
+                          "full": "Darius Garland",
+                          "first": "Darius",
+                          "last": "Garland",
+                          "ascii_first": "Darius",
+                          "ascii_last": "Garland"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/10462",
-                        "editorial_player_key": "nba.p.10462",
-                        "editorial_team_key": "nba.t.26",
-                        "editorial_team_full_name": "Utah Jazz",
-                        "editorial_team_abbr": "UTA",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/utah/",
+                        "url": "https://sports.yahoo.com/nba/players/6167",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Ankle",
+                        "editorial_player_key": "nba.p.6167",
+                        "editorial_team_key": "nba.t.12",
+                        "editorial_team_full_name": "LA Clippers",
+                        "editorial_team_abbr": "LAC",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/la-clippers/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "19",
-                        "display_position": "SF,PF",
+                        "uniform_number": "10",
+                        "display_position": "PG",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/ld3gLyhN_moiY9SgITlw5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10462.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/bpQcSkfY4.snO4.qttQlmQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6167.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/ld3gLyhN_moiY9SgITlw5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10132026/10462.1.png",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/bpQcSkfY4.snO4.qttQlmQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6167.1.png",
                         "is_undroppable": "0",
                         "position_type": "P",
-                        "primary_position": "SF",
+                        "primary_position": "PG",
                         "eligible_positions": {
-                          "position": [
-                            "SF",
-                            "PF",
-                            "F",
-                            "Util"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
                           "position": [
                             "PG",
-                            "SG",
-                            "C"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798563549",
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-30",
-                          "position": "BN",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
-                        "player_key": "478.p.6450",
-                        "player_id": "6450",
-                        "name": {
-                          "full": "Paul Reed",
-                          "first": "Paul",
-                          "last": "Reed",
-                          "ascii_first": "Paul",
-                          "ascii_last": "Reed"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/6450",
-                        "editorial_player_key": "nba.p.6450",
-                        "editorial_team_key": "nba.t.8",
-                        "editorial_team_full_name": "Detroit Pistons",
-                        "editorial_team_abbr": "DET",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/detroit/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "7",
-                        "display_position": "PF,C",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/xliC3p9evmsIgMxeQ7RB2A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/6450.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/xliC3p9evmsIgMxeQ7RB2A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10152026/6450.1.png",
-                        "is_undroppable": "0",
-                        "position_type": "P",
-                        "primary_position": "PF",
-                        "eligible_positions": {
-                          "position": [
-                            "PF",
-                            "F",
-                            "C",
-                            "Util"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
-                          "position": [
-                            "PG",
-                            "SG",
-                            "SF"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798429128",
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-30",
-                          "position": "BN",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
-                        "player_key": "478.p.6707",
-                        "player_id": "6707",
-                        "name": {
-                          "full": "Tari Eason",
-                          "first": "Tari",
-                          "last": "Eason",
-                          "ascii_first": "Tari",
-                          "ascii_last": "Eason"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/6707",
-                        "status": "Q",
-                        "status_full": "Questionable",
-                        "injury_note": "Thigh",
-                        "editorial_player_key": "nba.p.6707",
-                        "editorial_team_key": "nba.t.10",
-                        "editorial_team_full_name": "Houston Rockets",
-                        "editorial_team_abbr": "HOU",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/houston/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "17",
-                        "display_position": "SG,SF,PF",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/q9C9KU6qYzUPzIwXH7PJhA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6707.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/q9C9KU6qYzUPzIwXH7PJhA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6707.1.png",
-                        "is_undroppable": "0",
-                        "position_type": "P",
-                        "primary_position": "SG",
-                        "eligible_positions": {
-                          "position": [
-                            "SG",
                             "G",
-                            "SF",
-                            "PF",
-                            "F",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
                           "position": [
-                            "PG",
+                            "SG",
+                            "SF",
+                            "PF",
                             "C"
                           ]
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798596610",
+                        "player_notes_last_timestamp": "1798668461",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -9964,6 +9982,9 @@
                           "ascii_last": "Şengün"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6558",
+                        "status": "Q",
+                        "status_full": "Questionable",
+                        "injury_note": "Hand",
                         "editorial_player_key": "nba.p.6558",
                         "editorial_team_key": "nba.t.10",
                         "editorial_team_full_name": "Houston Rockets",
@@ -10001,7 +10022,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798612862",
+                        "player_notes_last_timestamp": "1798665964",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -10389,7 +10410,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798599602",
+                        "player_notes_last_timestamp": "1798647213",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -10663,7 +10684,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798318774",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798648103",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -11446,7 +11468,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798042739",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798667425",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -11834,7 +11857,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798473407",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798658691",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -11890,70 +11914,12 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798459425",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798648565",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
                           "position": "F",
-                          "is_flex": "0"
-                        }
-                      },
-                      {
-                        "player_key": "478.p.6515",
-                        "player_id": "6515",
-                        "name": {
-                          "full": "Scottie Barnes",
-                          "first": "Scottie",
-                          "last": "Barnes",
-                          "ascii_first": "Scottie",
-                          "ascii_last": "Barnes"
-                        },
-                        "url": "https://sports.yahoo.com/nba/players/6515",
-                        "status": "O",
-                        "status_full": "Out (short-term injury)",
-                        "injury_note": "Knee",
-                        "editorial_player_key": "nba.p.6515",
-                        "editorial_team_key": "nba.t.28",
-                        "editorial_team_full_name": "Toronto Raptors",
-                        "editorial_team_abbr": "TOR",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/toronto/",
-                        "is_keeper": {
-                          "status": "",
-                          "cost": "",
-                          "kept": ""
-                        },
-                        "uniform_number": "4",
-                        "display_position": "SF,PF,C",
-                        "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/bSm3Be8nDURrtH7g_SptBQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6515.1.png",
-                          "size": "small"
-                        },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/bSm3Be8nDURrtH7g_SptBQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6515.1.png",
-                        "is_undroppable": "1",
-                        "position_type": "P",
-                        "primary_position": "SF",
-                        "eligible_positions": {
-                          "position": [
-                            "SF",
-                            "PF",
-                            "F",
-                            "C",
-                            "Util",
-                            "IL"
-                          ]
-                        },
-                        "eligible_positions_to_add": {
-                          "position": [
-                            "PG",
-                            "SG"
-                          ]
-                        },
-                        "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798487280",
-                        "selected_position": {
-                          "coverage_type": "date",
-                          "date": "2026-12-30",
-                          "position": "C",
                           "is_flex": "0"
                         }
                       },
@@ -12004,6 +11970,62 @@
                         },
                         "has_player_notes": "1",
                         "player_notes_last_timestamp": "1798519992",
+                        "selected_position": {
+                          "coverage_type": "date",
+                          "date": "2026-12-30",
+                          "position": "C",
+                          "is_flex": "0"
+                        }
+                      },
+                      {
+                        "player_key": "478.p.6693",
+                        "player_id": "6693",
+                        "name": {
+                          "full": "Jabari Smith Jr.",
+                          "first": "Jabari",
+                          "last": "Smith Jr.",
+                          "ascii_first": "Jabari",
+                          "ascii_last": "Smith Jr."
+                        },
+                        "url": "https://sports.yahoo.com/nba/players/6693",
+                        "editorial_player_key": "nba.p.6693",
+                        "editorial_team_key": "nba.t.10",
+                        "editorial_team_full_name": "Houston Rockets",
+                        "editorial_team_abbr": "HOU",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/houston/",
+                        "is_keeper": {
+                          "status": "",
+                          "cost": "",
+                          "kept": ""
+                        },
+                        "uniform_number": "10",
+                        "display_position": "PF,C",
+                        "headshot": {
+                          "url": "https://s.yimg.com/iu/api/res/1.2/XtwqGu_1wiPuEgU3CQeyqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6693.1.png",
+                          "size": "small"
+                        },
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/XtwqGu_1wiPuEgU3CQeyqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6693.1.png",
+                        "is_undroppable": "0",
+                        "position_type": "P",
+                        "primary_position": "PF",
+                        "eligible_positions": {
+                          "position": [
+                            "PF",
+                            "F",
+                            "C",
+                            "Util"
+                          ]
+                        },
+                        "eligible_positions_to_add": {
+                          "position": [
+                            "PG",
+                            "SG",
+                            "SF"
+                          ]
+                        },
+                        "has_player_notes": "1",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798647728",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -12282,7 +12304,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798601855",
+                        "player_notes_last_timestamp": "1798647421",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -12291,53 +12313,57 @@
                         }
                       },
                       {
-                        "player_key": "478.p.6693",
-                        "player_id": "6693",
+                        "player_key": "478.p.6515",
+                        "player_id": "6515",
                         "name": {
-                          "full": "Jabari Smith Jr.",
-                          "first": "Jabari",
-                          "last": "Smith Jr.",
-                          "ascii_first": "Jabari",
-                          "ascii_last": "Smith Jr."
+                          "full": "Scottie Barnes",
+                          "first": "Scottie",
+                          "last": "Barnes",
+                          "ascii_first": "Scottie",
+                          "ascii_last": "Barnes"
                         },
-                        "url": "https://sports.yahoo.com/nba/players/6693",
-                        "editorial_player_key": "nba.p.6693",
-                        "editorial_team_key": "nba.t.10",
-                        "editorial_team_full_name": "Houston Rockets",
-                        "editorial_team_abbr": "HOU",
-                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/houston/",
+                        "url": "https://sports.yahoo.com/nba/players/6515",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Knee",
+                        "editorial_player_key": "nba.p.6515",
+                        "editorial_team_key": "nba.t.28",
+                        "editorial_team_full_name": "Toronto Raptors",
+                        "editorial_team_abbr": "TOR",
+                        "editorial_team_url": "https://sports.yahoo.com/nba/teams/toronto/",
                         "is_keeper": {
                           "status": "",
                           "cost": "",
                           "kept": ""
                         },
-                        "uniform_number": "10",
-                        "display_position": "PF,C",
+                        "uniform_number": "4",
+                        "display_position": "SF,PF,C",
                         "headshot": {
-                          "url": "https://s.yimg.com/iu/api/res/1.2/XtwqGu_1wiPuEgU3CQeyqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6693.1.png",
+                          "url": "https://s.yimg.com/iu/api/res/1.2/bSm3Be8nDURrtH7g_SptBQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6515.1.png",
                           "size": "small"
                         },
-                        "image_url": "https://s.yimg.com/iu/api/res/1.2/XtwqGu_1wiPuEgU3CQeyqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10162026/6693.1.png",
-                        "is_undroppable": "0",
+                        "image_url": "https://s.yimg.com/iu/api/res/1.2/bSm3Be8nDURrtH7g_SptBQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nba_cutout/players_l/10142026/6515.1.png",
+                        "is_undroppable": "1",
                         "position_type": "P",
-                        "primary_position": "PF",
+                        "primary_position": "SF",
                         "eligible_positions": {
                           "position": [
+                            "SF",
                             "PF",
                             "F",
                             "C",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
                           "position": [
                             "PG",
-                            "SG",
-                            "SF"
+                            "SG"
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798414077",
+                        "player_notes_last_timestamp": "1798487280",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -12397,7 +12423,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798491687",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798666919",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -12575,6 +12602,9 @@
                           "ascii_last": "Durant"
                         },
                         "url": "https://sports.yahoo.com/nba/players/4244",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Rest",
                         "editorial_player_key": "nba.p.4244",
                         "editorial_team_key": "nba.t.10",
                         "editorial_team_full_name": "Houston Rockets",
@@ -12602,7 +12632,8 @@
                             "SF",
                             "PF",
                             "F",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -12613,7 +12644,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798611866",
+                        "player_notes_last_timestamp": "1798665592",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -12668,7 +12699,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798562240",
                         "selected_position": {
                           "coverage_type": "date",
@@ -12947,7 +12977,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798425963",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798648710",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -13003,7 +13034,6 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "has_recent_player_notes": "1",
                         "player_notes_last_timestamp": "1798565039",
                         "selected_position": {
                           "coverage_type": "date",
@@ -13191,8 +13221,8 @@
                           "ascii_last": "Bey"
                         },
                         "url": "https://sports.yahoo.com/nba/players/6411",
-                        "status": "Q",
-                        "status_full": "Questionable",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
                         "injury_note": "Illness",
                         "editorial_player_key": "nba.p.6411",
                         "editorial_team_key": "nba.t.3",
@@ -13219,7 +13249,8 @@
                             "SF",
                             "PF",
                             "F",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -13231,7 +13262,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798580056",
+                        "player_notes_last_timestamp": "1798655013",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -13250,6 +13281,9 @@
                           "ascii_last": "James"
                         },
                         "url": "https://sports.yahoo.com/nba/players/3704",
+                        "status": "O",
+                        "status_full": "Out (short-term injury)",
+                        "injury_note": "Back",
                         "editorial_player_key": "nba.p.3704",
                         "editorial_team_key": "nba.t.20",
                         "editorial_team_full_name": "Philadelphia 76ers",
@@ -13275,7 +13309,8 @@
                             "SF",
                             "PF",
                             "F",
-                            "Util"
+                            "Util",
+                            "IL"
                           ]
                         },
                         "eligible_positions_to_add": {
@@ -13287,7 +13322,7 @@
                         },
                         "has_player_notes": "1",
                         "has_recent_player_notes": "1",
-                        "player_notes_last_timestamp": "1798610001",
+                        "player_notes_last_timestamp": "1798662340",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -13346,7 +13381,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798509927",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798667610",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -14351,7 +14387,8 @@
                           ]
                         },
                         "has_player_notes": "1",
-                        "player_notes_last_timestamp": "1798485691",
+                        "has_recent_player_notes": "1",
+                        "player_notes_last_timestamp": "1798667282",
                         "selected_position": {
                           "coverage_type": "date",
                           "date": "2026-12-30",
@@ -14375,7 +14412,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/teams;out=roster",
-          "time": "142.74215698242ms",
+          "time": "119.98081207275ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -31389,7 +31426,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/transactions",
-          "time": "72.556018829346ms",
+          "time": "64.750909805298ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -31448,6 +31485,9 @@
                   "ascii_last": "James"
                 },
                 "url": "https://sports.yahoo.com/nba/players/3704",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Back",
                 "editorial_player_key": "nba.p.3704",
                 "editorial_team_key": "nba.t.20",
                 "editorial_team_full_name": "Philadelphia 76ers",
@@ -31473,7 +31513,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -31485,7 +31526,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798610001"
+                "player_notes_last_timestamp": "1798662340"
               },
               {
                 "player_key": "478.p.4244",
@@ -31498,6 +31539,9 @@
                   "ascii_last": "Durant"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4244",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Rest",
                 "editorial_player_key": "nba.p.4244",
                 "editorial_team_key": "nba.t.10",
                 "editorial_team_full_name": "Houston Rockets",
@@ -31525,7 +31569,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -31536,7 +31581,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798611866"
+                "player_notes_last_timestamp": "1798665592"
               },
               {
                 "player_key": "478.p.4245",
@@ -32228,7 +32273,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798608291"
+                "player_notes_last_timestamp": "1798647954"
               },
               {
                 "player_key": "478.p.4631",
@@ -32573,7 +32618,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798457466"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798653442"
               },
               {
                 "player_key": "478.p.4896",
@@ -32685,7 +32731,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;start=0;count=25",
-          "time": "30.804872512817ms",
+          "time": "28.923988342285ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -32744,6 +32790,9 @@
                   "ascii_last": "James"
                 },
                 "url": "https://sports.yahoo.com/nba/players/3704",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Back",
                 "editorial_player_key": "nba.p.3704",
                 "editorial_team_key": "nba.t.20",
                 "editorial_team_full_name": "Philadelphia 76ers",
@@ -32769,7 +32818,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -32781,7 +32831,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798610001"
+                "player_notes_last_timestamp": "1798662340"
               },
               {
                 "player_key": "478.p.4244",
@@ -32794,6 +32844,9 @@
                   "ascii_last": "Durant"
                 },
                 "url": "https://sports.yahoo.com/nba/players/4244",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Rest",
                 "editorial_player_key": "nba.p.4244",
                 "editorial_team_key": "nba.t.10",
                 "editorial_team_full_name": "Houston Rockets",
@@ -32821,7 +32874,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -32832,7 +32886,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798611866"
+                "player_notes_last_timestamp": "1798665592"
               },
               {
                 "player_key": "478.p.4245",
@@ -33524,7 +33578,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798608291"
+                "player_notes_last_timestamp": "1798647954"
               },
               {
                 "player_key": "478.p.4631",
@@ -33869,7 +33923,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798457466"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798653442"
               },
               {
                 "player_key": "478.p.4896",
@@ -34019,7 +34074,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797939969"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798652793"
               },
               {
                 "player_key": "478.p.4912",
@@ -34334,8 +34390,8 @@
                   "ascii_last": "Green"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5069",
-                "status": "D",
-                "status_full": "Doubtful",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Not Injury Related",
                 "editorial_player_key": "nba.p.5069",
                 "editorial_team_key": "nba.t.27",
@@ -34362,7 +34418,8 @@
                     "PF",
                     "F",
                     "C",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -34373,7 +34430,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798581211"
               },
               {
@@ -34668,7 +34724,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798602970"
+                "player_notes_last_timestamp": "1798649528"
               },
               {
                 "player_key": "478.p.5187",
@@ -34977,6 +35033,9 @@
                   "ascii_last": "Embiid"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5294",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Ankle",
                 "editorial_player_key": "nba.p.5294",
                 "editorial_team_key": "nba.t.20",
                 "editorial_team_full_name": "Philadelphia 76ers",
@@ -35000,7 +35059,8 @@
                 "eligible_positions": {
                   "position": [
                     "C",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -35013,7 +35073,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798644149"
+                "player_notes_last_timestamp": "1798662491"
               },
               {
                 "player_key": "478.p.5295",
@@ -36048,7 +36108,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798570235"
               },
               {
@@ -36390,7 +36449,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798565296"
               },
               {
@@ -36799,9 +36857,6 @@
                   "ascii_last": "Brown"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5602",
-                "status": "Q",
-                "status_full": "Questionable",
-                "injury_note": "Hamstring",
                 "editorial_player_key": "nba.p.5602",
                 "editorial_team_key": "nba.t.20",
                 "editorial_team_full_name": "Philadelphia 76ers",
@@ -36840,7 +36895,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798578254"
+                "player_notes_last_timestamp": "1798662812"
               },
               {
                 "player_key": "478.p.5636",
@@ -37546,6 +37601,9 @@
                   "ascii_last": "VanVleet"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5727",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Knee",
                 "editorial_player_key": "nba.p.5727",
                 "editorial_team_key": "nba.t.10",
                 "editorial_team_full_name": "Houston Rockets",
@@ -37570,7 +37628,8 @@
                   "position": [
                     "PG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -37582,7 +37641,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797866227"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798665829"
               },
               {
                 "player_key": "478.p.5739",
@@ -37595,6 +37655,9 @@
                   "ascii_last": "Payton II"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5739",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Knee",
                 "editorial_player_key": "nba.p.5739",
                 "editorial_team_key": "nba.t.9",
                 "editorial_team_full_name": "Golden State Warriors",
@@ -37632,7 +37695,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797990859"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798664322"
               },
               {
                 "player_key": "478.p.5747",
@@ -37645,8 +37709,8 @@
                   "ascii_last": "Jones Jr."
                 },
                 "url": "https://sports.yahoo.com/nba/players/5747",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Groin",
                 "editorial_player_key": "nba.p.5747",
                 "editorial_team_key": "nba.t.7",
@@ -37673,7 +37737,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -37684,7 +37749,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798558921"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798663400"
               },
               {
                 "player_key": "478.p.5754",
@@ -37735,7 +37801,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798599602"
+                "player_notes_last_timestamp": "1798647213"
               },
               {
                 "player_key": "478.p.5763",
@@ -38048,6 +38114,9 @@
                   "ascii_last": "Collins"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5823",
+                "status": "P",
+                "status_full": "Probable",
+                "injury_note": "Illness",
                 "editorial_player_key": "nba.p.5823",
                 "editorial_team_key": "nba.t.4",
                 "editorial_team_full_name": "Chicago Bulls",
@@ -38084,7 +38153,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798582904"
+                "player_notes_last_timestamp": "1798656437"
               },
               {
                 "player_key": "478.p.5824",
@@ -38336,7 +38405,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798577499"
               },
               {
@@ -38447,8 +38515,8 @@
                   "ascii_last": "Kuzma"
                 },
                 "url": "https://sports.yahoo.com/nba/players/5840",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Abdomen",
                 "editorial_player_key": "nba.p.5840",
                 "editorial_team_key": "nba.t.15",
@@ -38475,7 +38543,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -38486,7 +38555,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798490995"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798667496"
               },
               {
                 "player_key": "478.p.5841",
@@ -39664,7 +39734,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798561298"
               },
               {
@@ -39678,6 +39747,9 @@
                   "ascii_last": "Porter Jr."
                 },
                 "url": "https://sports.yahoo.com/nba/players/6025",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
+                "injury_note": "Illness",
                 "editorial_player_key": "nba.p.6025",
                 "editorial_team_key": "nba.t.3",
                 "editorial_team_full_name": "New Orleans Pelicans",
@@ -39705,7 +39777,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -39715,7 +39788,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798558648"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798668493"
               },
               {
                 "player_key": "478.p.6027",
@@ -39913,7 +39987,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798562898"
               },
               {
@@ -40175,9 +40248,6 @@
                   "ascii_last": "Shamet"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6037",
-                "status": "P",
-                "status_full": "Probable",
-                "injury_note": "Calf",
                 "editorial_player_key": "nba.p.6037",
                 "editorial_team_key": "nba.t.18",
                 "editorial_team_full_name": "New York Knicks",
@@ -40216,7 +40286,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798583881"
+                "player_notes_last_timestamp": "1798655413"
               },
               {
                 "player_key": "478.p.6038",
@@ -40264,7 +40334,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798507675"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798648351"
               },
               {
                 "player_key": "478.p.6043",
@@ -40408,7 +40479,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798562506"
               },
               {
@@ -41006,7 +41076,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798318774"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798648103"
               },
               {
                 "player_key": "478.p.6165",
@@ -41159,7 +41230,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798584844"
+                "player_notes_last_timestamp": "1798668461"
               },
               {
                 "player_key": "478.p.6169",
@@ -41212,7 +41283,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798572580"
               },
               {
@@ -41226,6 +41296,9 @@
                   "ascii_last": "Hayes"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6170",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Knee",
                 "editorial_player_key": "nba.p.6170",
                 "editorial_team_key": "nba.t.26",
                 "editorial_team_full_name": "Utah Jazz",
@@ -41261,7 +41334,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797867661"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798656114"
               },
               {
                 "player_key": "478.p.6171",
@@ -41314,7 +41388,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798509927"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798667610"
               },
               {
                 "player_key": "478.p.6173",
@@ -41466,7 +41541,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798601855"
+                "player_notes_last_timestamp": "1798647421"
               },
               {
                 "player_key": "478.p.6205",
@@ -41566,9 +41641,7 @@
                     "SF",
                     "PF"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797796894"
+                }
               },
               {
                 "player_key": "478.p.6208",
@@ -41768,7 +41841,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797941874"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798648388"
               },
               {
                 "player_key": "478.p.6217",
@@ -41882,6 +41956,9 @@
                   "ascii_last": "Claxton"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6219",
+                "status": "P",
+                "status_full": "Probable",
+                "injury_note": "Foot",
                 "editorial_player_key": "nba.p.6219",
                 "editorial_team_key": "nba.t.4",
                 "editorial_team_full_name": "Chicago Bulls",
@@ -41918,7 +41995,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798605047"
+                "player_notes_last_timestamp": "1798655785"
               },
               {
                 "player_key": "478.p.6224",
@@ -43214,7 +43291,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798260421"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798657860"
               },
               {
                 "player_key": "478.p.6404",
@@ -43483,8 +43561,8 @@
                   "ascii_last": "Bey"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6411",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Illness",
                 "editorial_player_key": "nba.p.6411",
                 "editorial_team_key": "nba.t.3",
@@ -43511,7 +43589,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -43523,7 +43602,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798580056"
+                "player_notes_last_timestamp": "1798655013"
               },
               {
                 "player_key": "478.p.6412",
@@ -43721,7 +43800,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798579915"
               },
               {
@@ -43771,7 +43849,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798562240"
               },
               {
@@ -44022,7 +44099,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798127807"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798650017"
               },
               {
                 "player_key": "478.p.6434",
@@ -44415,7 +44493,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798326918"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798648207"
               },
               {
                 "player_key": "478.p.6511",
@@ -44874,7 +44953,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798042739"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798667425"
               },
               {
                 "player_key": "478.p.6551",
@@ -44923,7 +45003,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798457770"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798649221"
               },
               {
                 "player_key": "478.p.6552",
@@ -45027,7 +45108,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798569304"
               },
               {
@@ -45092,6 +45172,9 @@
                   "ascii_last": "Şengün"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6558",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Hand",
                 "editorial_player_key": "nba.p.6558",
                 "editorial_team_key": "nba.t.10",
                 "editorial_team_full_name": "Houston Rockets",
@@ -45129,7 +45212,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798612862"
+                "player_notes_last_timestamp": "1798665964"
               },
               {
                 "player_key": "478.p.6559",
@@ -45179,7 +45262,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798459425"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798648565"
               },
               {
                 "player_key": "478.p.6560",
@@ -45579,7 +45663,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798602954"
+                "player_notes_last_timestamp": "1798648079"
               },
               {
                 "player_key": "478.p.6574",
@@ -47158,7 +47242,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798485691"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798667282"
               },
               {
                 "player_key": "478.p.6692",
@@ -47258,7 +47343,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798414077"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798647728"
               },
               {
                 "player_key": "478.p.6694",
@@ -47411,7 +47497,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798565637"
               },
               {
@@ -47612,7 +47697,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798491882"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798658069"
               },
               {
                 "player_key": "478.p.6702",
@@ -47715,7 +47801,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798577348"
               },
               {
@@ -47870,7 +47955,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798596610"
+                "player_notes_last_timestamp": "1798665985"
               },
               {
                 "player_key": "478.p.6708",
@@ -47885,6 +47970,7 @@
                 "url": "https://sports.yahoo.com/nba/players/6708",
                 "status": "NA",
                 "status_full": "Not Active",
+                "injury_note": "Shoulder",
                 "editorial_player_key": "nba.p.6708",
                 "editorial_team_key": "nba.t.25",
                 "editorial_team_full_name": "Oklahoma City Thunder",
@@ -48268,7 +48354,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798587729"
+                "player_notes_last_timestamp": "1798659025"
               },
               {
                 "player_key": "478.p.6716",
@@ -48564,7 +48650,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798599319"
+                "player_notes_last_timestamp": "1798652583"
               },
               {
                 "player_key": "478.p.6722",
@@ -49121,8 +49207,8 @@
                   "ascii_last": "Rollins"
                 },
                 "url": "https://sports.yahoo.com/nba/players/6734",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Back",
                 "editorial_player_key": "nba.p.6734",
                 "editorial_team_key": "nba.t.15",
@@ -49149,7 +49235,8 @@
                     "PG",
                     "SG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -49161,7 +49248,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798567939"
+                "player_notes_last_timestamp": "1798667611"
               },
               {
                 "player_key": "478.p.6735",
@@ -49357,7 +49444,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798565429"
               },
               {
@@ -49702,7 +49788,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798562081"
               },
               {
@@ -50881,7 +50966,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798307993"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798658608"
               },
               {
                 "player_key": "478.p.10050",
@@ -51125,7 +51211,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798562672"
               },
               {
@@ -51640,6 +51725,9 @@
                   "ascii_last": "Phillips"
                 },
                 "url": "https://sports.yahoo.com/nba/players/10083",
+                "status": "Q",
+                "status_full": "Questionable",
+                "injury_note": "Hamstring",
                 "editorial_player_key": "nba.p.10083",
                 "editorial_team_key": "nba.t.10",
                 "editorial_team_full_name": "Houston Rockets",
@@ -51775,7 +51863,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798327132"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798652581"
               },
               {
                 "player_key": "478.p.10086",
@@ -52030,7 +52119,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798491687"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798666919"
               },
               {
                 "player_key": "478.p.10094",
@@ -52129,7 +52219,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798473203"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798658204"
               },
               {
                 "player_key": "478.p.10096",
@@ -52231,7 +52322,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798474013"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798652478"
               },
               {
                 "player_key": "478.p.10098",
@@ -52428,7 +52520,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798564620"
               },
               {
@@ -52784,7 +52875,8 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "player_notes_last_timestamp": "1798351816"
+                "has_recent_player_notes": "1",
+                "player_notes_last_timestamp": "1798654250"
               },
               {
                 "player_key": "478.p.10111",
@@ -53078,9 +53170,7 @@
                     "PG",
                     "SG"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797799025"
+                }
               },
               {
                 "player_key": "478.p.10117",
@@ -53326,7 +53416,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798564901"
               },
               {
@@ -54465,6 +54554,7 @@
                 "url": "https://sports.yahoo.com/nba/players/10262",
                 "status": "NA",
                 "status_full": "Not Active",
+                "injury_note": "Personal",
                 "editorial_player_key": "nba.p.10262",
                 "editorial_team_key": "nba.t.6",
                 "editorial_team_full_name": "Dallas Mavericks",
@@ -54659,8 +54749,8 @@
                   "ascii_last": "George"
                 },
                 "url": "https://sports.yahoo.com/nba/players/10272",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Groin",
                 "editorial_player_key": "nba.p.10272",
                 "editorial_team_key": "nba.t.27",
@@ -54689,7 +54779,8 @@
                     "SF",
                     "PF",
                     "F",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -54700,7 +54791,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798582090"
+                "player_notes_last_timestamp": "1798655765"
               },
               {
                 "player_key": "478.p.10273",
@@ -54798,7 +54889,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798601806"
+                "player_notes_last_timestamp": "1798647490"
               },
               {
                 "player_key": "478.p.10275",
@@ -54898,7 +54989,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798602171"
+                "player_notes_last_timestamp": "1798647282"
               },
               {
                 "player_key": "478.p.10277",
@@ -55349,7 +55440,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798608357"
+                "player_notes_last_timestamp": "1798648007"
               },
               {
                 "player_key": "478.p.10286",
@@ -55693,7 +55784,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798561003"
               },
               {
@@ -55707,8 +55797,8 @@
                   "ascii_last": "Carter"
                 },
                 "url": "https://sports.yahoo.com/nba/players/10293",
-                "status": "Q",
-                "status_full": "Questionable",
+                "status": "O",
+                "status_full": "Out (short-term injury)",
                 "injury_note": "Wrist",
                 "editorial_player_key": "nba.p.10293",
                 "editorial_team_key": "nba.t.2",
@@ -55735,7 +55825,8 @@
                     "PG",
                     "SG",
                     "G",
-                    "Util"
+                    "Util",
+                    "IL"
                   ]
                 },
                 "eligible_positions_to_add": {
@@ -55747,7 +55838,7 @@
                 },
                 "has_player_notes": "1",
                 "has_recent_player_notes": "1",
-                "player_notes_last_timestamp": "1798580796"
+                "player_notes_last_timestamp": "1798654115"
               },
               {
                 "player_key": "478.p.10294",
@@ -56090,9 +56181,7 @@
                     "SG",
                     "C"
                   ]
-                },
-                "has_player_notes": "1",
-                "player_notes_last_timestamp": "1797794711"
+                }
               },
               {
                 "player_key": "478.p.10304",
@@ -56490,7 +56579,6 @@
                   ]
                 },
                 "has_player_notes": "1",
-                "has_recent_player_notes": "1",
                 "player_notes_last_timestamp": "1798565039"
               },
               {
@@ -57574,7 +57662,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/players;sort_type=date;sort_date=2026-12-30;start=0;count=500",
-          "time": "216.28594398499ms",
+          "time": "185.36615371704ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -59170,7 +59258,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=1",
-          "time": "85.489988327026ms",
+          "time": "82.401037216187ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -60767,7 +60855,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=2",
-          "time": "77.831029891968ms",
+          "time": "84.336996078491ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -62364,7 +62452,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=3",
-          "time": "75.860977172852ms",
+          "time": "105.52287101746ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -63961,7 +64049,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=4",
-          "time": "84.835052490234ms",
+          "time": "84.503889083862ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -65558,7 +65646,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=5",
-          "time": "88.719129562378ms",
+          "time": "83.315849304199ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -67155,7 +67243,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=6",
-          "time": "77.45099067688ms",
+          "time": "91.749906539917ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -68752,7 +68840,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=7",
-          "time": "112.11490631104ms",
+          "time": "99.020957946777ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -70349,7 +70437,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=8",
-          "time": "103.31416130066ms",
+          "time": "91.010093688965ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -71946,7 +72034,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=9",
-          "time": "84.228038787842ms",
+          "time": "97.009897232056ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -72394,7 +72482,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "30",
+                            "remaining_games": "27",
                             "live_games": "0",
                             "completed_games": "12"
                           }
@@ -72648,7 +72736,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "12"
                           }
@@ -72902,7 +72990,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "10"
                           }
@@ -73001,7 +73089,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "17",
+                            "remaining_games": "20",
                             "live_games": "0",
                             "completed_games": "10"
                           }
@@ -73255,7 +73343,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "25",
+                            "remaining_games": "22",
                             "live_games": "0",
                             "completed_games": "13"
                           }
@@ -73410,7 +73498,7 @@
                           "coverage_type": "week",
                           "week": "10",
                           "total": {
-                            "remaining_games": "17",
+                            "remaining_games": "20",
                             "live_games": "0",
                             "completed_games": "11"
                           }
@@ -73531,7 +73619,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=10",
-          "time": "82.515001296997ms",
+          "time": "78.620910644531ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -74113,7 +74201,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "48",
+                            "remaining_games": "45",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74327,7 +74415,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "44",
+                            "remaining_games": "40",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74426,7 +74514,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "29",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74541,7 +74629,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "47",
+                            "remaining_games": "44",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74854,7 +74942,7 @@
                           "coverage_type": "week",
                           "week": "11",
                           "total": {
-                            "remaining_games": "37",
+                            "remaining_games": "34",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -74876,7 +74964,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=11",
-          "time": "82.506895065308ms",
+          "time": "86.99893951416ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -75557,7 +75645,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "28",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -75672,7 +75760,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -75886,7 +75974,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -76100,7 +76188,7 @@
                           "coverage_type": "week",
                           "week": "12",
                           "total": {
-                            "remaining_games": "36",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -76221,7 +76309,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=12",
-          "time": "82.184076309204ms",
+          "time": "75.94895362854ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -77017,7 +77105,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "30",
+                            "remaining_games": "28",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77116,7 +77204,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "37",
+                            "remaining_games": "33",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77445,7 +77533,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "27",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77544,7 +77632,7 @@
                           "coverage_type": "week",
                           "week": "13",
                           "total": {
-                            "remaining_games": "34",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -77566,7 +77654,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=13",
-          "time": "74.177026748657ms",
+          "time": "81.031084060669ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -78033,7 +78121,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "29",
+                            "remaining_games": "33",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78247,7 +78335,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78362,7 +78450,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "39",
+                            "remaining_games": "35",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78790,7 +78878,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "26",
+                            "remaining_games": "27",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78889,7 +78977,7 @@
                           "coverage_type": "week",
                           "week": "14",
                           "total": {
-                            "remaining_games": "36",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -78911,7 +78999,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=14",
-          "time": "70.381879806519ms",
+          "time": "77.613830566406ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -79164,7 +79252,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "28",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -79378,7 +79466,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "28",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -79592,7 +79680,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "35",
+                            "remaining_games": "31",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -79707,7 +79795,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "36",
+                            "remaining_games": "33",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -79806,7 +79894,7 @@
                           "coverage_type": "week",
                           "week": "15",
                           "total": {
-                            "remaining_games": "36",
+                            "remaining_games": "33",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -80256,7 +80344,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=15",
-          "time": "106.90999031067ms",
+          "time": "78.229904174805ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -80509,7 +80597,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "29",
+                            "remaining_games": "26",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -80723,7 +80811,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "34",
+                            "remaining_games": "30",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81052,7 +81140,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "38",
+                            "remaining_games": "34",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81151,7 +81239,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "37",
+                            "remaining_games": "33",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81365,7 +81453,7 @@
                           "coverage_type": "week",
                           "week": "16",
                           "total": {
-                            "remaining_games": "28",
+                            "remaining_games": "32",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -81601,7 +81689,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=16",
-          "time": "75.02293586731ms",
+          "time": "81.454992294312ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -81854,7 +81942,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "43",
+                            "remaining_games": "39",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82068,7 +82156,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "41",
+                            "remaining_games": "37",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82282,7 +82370,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "42",
+                            "remaining_games": "38",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82924,7 +83012,7 @@
                           "coverage_type": "week",
                           "week": "17",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "37",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -82946,7 +83034,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=17",
-          "time": "80.610990524292ms",
+          "time": "91.098070144653ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -83199,7 +83287,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "28",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -83528,7 +83616,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "33",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -84055,7 +84143,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "32",
+                            "remaining_games": "28",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -84170,7 +84258,7 @@
                           "coverage_type": "week",
                           "week": "18",
                           "total": {
-                            "remaining_games": "25",
+                            "remaining_games": "29",
                             "live_games": "0",
                             "completed_games": "0"
                           }
@@ -84291,7 +84379,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=18",
-          "time": "82.395792007446ms",
+          "time": "81.394910812378ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84345,7 +84433,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=19",
-          "time": "24.060964584351ms",
+          "time": "24.502038955688ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84399,7 +84487,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=20",
-          "time": "26.045083999634ms",
+          "time": "16.966819763184ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84453,7 +84541,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=21",
-          "time": "26.630878448486ms",
+          "time": "17.762899398804ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84509,7 +84597,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=22",
-          "time": "16.364097595215ms",
+          "time": "22.747993469238ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84565,7 +84653,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=23",
-          "time": "17.450094223022ms",
+          "time": "14.271020889282ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84621,7 +84709,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=24",
-          "time": "15.948057174683ms",
+          "time": "14.043092727661ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
@@ -84677,7 +84765,7 @@
         "_attributes": {
           "{http://www.w3.org/XML/1998/namespace}lang": "en-US",
           "{http://www.yahooapis.com/v1/base.rng}uri": "http://pub-api-ro.fantasysports.yahoo.com/fantasy/v2/league/nba.l.10203/scoreboard;week=25",
-          "time": "18.574953079224ms",
+          "time": "16.55101776123ms",
           "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
           "refresh_rate": "30"
         }
